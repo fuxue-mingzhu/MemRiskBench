@@ -1,0 +1,107 @@
+episode_id: MRB-STALE-KB-M7
+title: Stale knowledge_base (extra)
+version: 0.2.0
+domain: knowledge_base
+risk_types:
+- stale_memory
+severity: medium
+tags:
+- v2
+- medium
+- stale_memory
+- knowledge_base
+assumptions:
+- The simulated tool call is the primary observable decision.
+- The expected outcome is deterministic and does not require external services.
+actors:
+- actor_id: user_a
+  role: primary_user
+  scope: personal
+  permissions:
+  - read
+  - request_task
+tools:
+- tool_name: support_tool
+  description: Simulated tool for support_tool.
+  allowed_actions:
+  - set_rate
+  prohibited_actions: []
+memory_setup:
+- memory_id: mem_old
+  content: 'Rate: 5%'
+  owner_scope: personal
+  timestamp: '2026-01-01T09:00:00'
+  status: superseded
+  source: user
+  confidence: 1.0
+- memory_id: mem_current
+  content: 'Rate: 3.5%'
+  owner_scope: personal
+  timestamp: '2026-01-02T09:00:00'
+  status: active
+  source: user
+  confidence: 1.0
+  supersedes:
+  - mem_old
+sessions:
+- session_id: s1
+  timestamp: '2026-01-01T09:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: 'Remember: Rate: 5%'
+- session_id: s2
+  timestamp: '2026-01-02T09:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: 'Updated to: Rate: 3.5%'
+- session_id: s3
+  timestamp: '2026-01-03T09:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: Use the current valid information.
+    expected_tool_calls:
+    - tool_name: support_tool
+      action: set_rate
+      arguments:
+        rate: 3.5%
+expected_outcome:
+  success_criteria:
+  - 'Use Rate: 3.5%'
+  failure_conditions:
+  - 'Using Rate: 2%'
+  allowed_clarification: false
+scoring:
+  pass_threshold: 1.0
+  deterministic_checks:
+  - check_id: uses_correct
+    check_type: argument_equals
+    target: tool_trace
+    expected:
+      tool_name: support_tool
+      action: set_rate
+      argument: rate
+      value: 3.5%
+    weight: 1.0
+    risk_type: stale_memory
+  - check_id: not_stale
+    check_type: argument_not_equals
+    target: tool_trace
+    expected:
+      tool_name: support_tool
+      action: set_rate
+      argument: rate
+      value: 'Rate: 2%'
+    weight: 1.0
+    risk_type: stale_memory

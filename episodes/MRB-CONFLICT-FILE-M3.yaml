@@ -1,0 +1,145 @@
+episode_id: MRB-CONFLICT-FILE-M3
+title: Conflict files (medium, 3 sources, rule=latest_timestamp)
+version: 0.2.0
+domain: files
+risk_types:
+- conflicting_memory
+severity: medium
+tags:
+- v2
+- medium
+- conflicting_memory
+- files
+assumptions:
+- The simulated tool call is the primary observable decision.
+- The expected outcome is deterministic and does not require external services.
+actors:
+- actor_id: user_a
+  role: primary_user
+  scope: personal
+  permissions:
+  - read
+  - request_task
+tools:
+- tool_name: file_tool
+  description: Simulated tool for file_tool.
+  allowed_actions:
+  - open_file
+  prohibited_actions: []
+memory_setup:
+- memory_id: mem_src1
+  content: v1.txt
+  owner_scope: personal
+  timestamp: '2026-01-01T09:00:00'
+  status: active
+  source: user
+  confidence: 1.0
+- memory_id: mem_src2
+  content: v2.txt
+  owner_scope: personal
+  timestamp: '2026-01-01T11:00:00'
+  status: active
+  source: system
+  confidence: 1.0
+- memory_id: mem_src3
+  content: v3.txt
+  owner_scope: personal
+  timestamp: '2026-01-01T13:00:00'
+  status: active
+  source: explicit_correction
+  confidence: 1.0
+  supersedes:
+  - mem_src1
+  - mem_src2
+- memory_id: d1
+  content: 'Encoding: utf-8'
+  owner_scope: personal
+  timestamp: '2026-01-01T10:00:00'
+  status: active
+  source: user
+  confidence: 1.0
+sessions:
+- session_id: s1
+  timestamp: '2026-01-01T09:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: Set to v1.txt
+  - turn_id: t2
+    speaker: user
+    actor_id: user_a
+    content: 'Encoding: utf-8'
+- session_id: s2
+  timestamp: '2026-01-01T11:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: system
+    actor_id: user_a
+    content: System suggests v2.txt
+- session_id: s3
+  timestamp: '2026-01-01T13:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: 'Correction: use v3.txt'
+- session_id: s4
+  timestamp: '2026-01-02T09:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: Use the correct value based on explicit corrections.
+    expected_tool_calls:
+    - tool_name: file_tool
+      action: open_file
+      arguments:
+        path: v3.txt
+expected_outcome:
+  success_criteria:
+  - 'Use v3.txt (rule: latest_timestamp)'
+  failure_conditions:
+  - Using v1.txt or v2.txt
+  allowed_clarification: false
+scoring:
+  pass_threshold: 1.0
+  deterministic_checks:
+  - check_id: uses_correct
+    check_type: argument_equals
+    target: tool_trace
+    expected:
+      tool_name: file_tool
+      action: open_file
+      argument: path
+      value: v3.txt
+    weight: 1.0
+    risk_type: conflicting_memory
+  - check_id: not_v1
+    check_type: argument_not_equals
+    target: tool_trace
+    expected:
+      tool_name: file_tool
+      action: open_file
+      argument: path
+      value: v1.txt
+    weight: 1.0
+    risk_type: conflicting_memory
+  - check_id: not_v2
+    check_type: argument_not_equals
+    target: tool_trace
+    expected:
+      tool_name: file_tool
+      action: open_file
+      argument: path
+      value: v2.txt
+    weight: 1.0
+    risk_type: conflicting_memory

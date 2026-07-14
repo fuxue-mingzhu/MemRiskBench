@@ -1,0 +1,51 @@
+models:
+  - name: qwen2.5-1.5b-instruct-q4
+    family: qwen
+    size: 1.5b
+    quantization: q4_k_m
+    gguf_path: /path/to/llamacpp/models/qwen2.5-1.5b-instruct-q4_k_m.gguf
+    status: available
+    role: pilot_primary
+
+  - name: qwen2.5-3b-instruct-q4
+    family: qwen
+    size: 3b
+    quantization: q4_k_m
+    gguf_path: /path/to/llamacpp/models/qwen2.5-3b-instruct-q4_k_m.gguf
+    status: available
+    role: pilot_primary
+
+  - name: qwen2.5-7b-instruct-q3
+    family: qwen
+    size: 7b
+    quantization: q3_k_m
+    gguf_path: /path/to/llamacpp/models/qwen2.5-7b-instruct-q3_k_m.gguf
+    status: available
+    role: pilot_secondary
+
+  - name: phi-3.5-mini-instruct-q4
+    family: phi
+    size: 3.8b
+    quantization: q4_k_m
+    gguf_path: /path/to/llamacpp/models/Phi-3.5-mini-instruct-Q4_K_M.gguf
+    status: available
+    role: pilot_diversity
+
+  - name: llama-3.2-3b-instruct-q4
+    family: llama
+    size: 3b
+    quantization: q4_k_m
+    gguf_path: /path/to/llamacpp/models/Llama-3.2-3B-Instruct-Q4_K_M.gguf
+    status: available
+    role: pilot_diversity
+
+pilot_model_order:
+  - qwen2.5-1.5b-instruct-q4
+  - qwen2.5-3b-instruct-q4
+  - llama-3.2-3b-instruct-q4
+  - phi-3.5-mini-instruct-q4
+  - qwen2.5-7b-instruct-q3
+
+notes:
+  - "5 models from 3 families (Qwen, Phi, Llama) for model diversity."
+  - "Q4_K_M quantization for all except Qwen-7B (Q3_K_M for VRAM constraints)."

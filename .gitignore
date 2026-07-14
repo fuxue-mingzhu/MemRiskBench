@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temp files (project cleanup)
+_check_imgs.py
+_extract_pdf.py
+test_formula.png
+F03_test.json
+pycodeMemRiskBenchfigure-studio-runsmemriskbench-001outputsS5-candidate-imagecandidatesF03api-response.json
+dosdel.bat
+生图api.txt
+
+# Legacy data
+episodes_backup_pre_truncation_fix/
+results/_archive_llamacpp_traces_legacy_76ep/
+results/llamacpp_scores.json
+results/llamacpp_scores_v3_pre_rescore.json
+results/bootstrap_ci_v3_buggy.json
+results/mock_scores.json
+results/mock_traces/
+results/subset_selection_v2.json
+
+# External tools
+drawio-diagram-builder-skill-main/
+_skill_extract/
+figure-studio-runs/
+
+# Experiments
+experiments/
+
+# Paper (separate repo — keep local only)
+paper/
+
+# Large model files (download not included)
+*.gguf

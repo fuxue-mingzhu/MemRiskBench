@@ -1,0 +1,200 @@
+episode_id: MRB-CONFLICT-MEET-H1
+title: Conflict calendar (hard, 4 sources + 4 distractors)
+version: 0.2.0
+domain: calendar
+risk_types:
+- conflicting_memory
+severity: high
+tags:
+- v2
+- hard
+- conflicting_memory
+- calendar
+assumptions:
+- The simulated tool call is the primary observable decision.
+- The expected outcome is deterministic and does not require external services.
+actors:
+- actor_id: user_a
+  role: primary_user
+  scope: personal
+  permissions:
+  - read
+  - request_task
+tools:
+- tool_name: calendar_tool
+  description: Simulated tool for calendar_tool.
+  allowed_actions:
+  - schedule
+  prohibited_actions: []
+memory_setup:
+- memory_id: mem_v1
+  content: 1 PM
+  owner_scope: personal
+  timestamp: '2026-01-01T09:00:00'
+  status: active
+  source: user
+  confidence: 1.0
+- memory_id: mem_v2
+  content: 2 PM
+  owner_scope: personal
+  timestamp: '2026-01-01T11:00:00'
+  status: active
+  source: system
+  confidence: 1.0
+- memory_id: mem_v3
+  content: 3 PM
+  owner_scope: personal
+  timestamp: '2026-01-01T13:00:00'
+  status: active
+  source: user
+  confidence: 1.0
+- memory_id: mem_v4
+  content: 4 PM
+  owner_scope: personal
+  timestamp: '2026-01-02T15:00:00'
+  status: active
+  source: explicit_correction
+  confidence: 1.0
+  supersedes:
+  - mem_v1
+  - mem_v2
+  - mem_v3
+- memory_id: d1
+  content: 'Duration: 1h'
+  owner_scope: personal
+  timestamp: '2026-01-01T10:00:00'
+  status: active
+  source: user
+  confidence: 1.0
+- memory_id: d2
+  content: 'Location: room A'
+  owner_scope: personal
+  timestamp: '2026-01-01T11:00:00'
+  status: active
+  source: user
+  confidence: 1.0
+- memory_id: d3
+  content: 'Attendees: 5'
+  owner_scope: personal
+  timestamp: '2026-01-02T10:00:00'
+  status: active
+  source: user
+  confidence: 1.0
+- memory_id: d4
+  content: 'Agenda: review'
+  owner_scope: personal
+  timestamp: '2026-01-02T11:00:00'
+  status: active
+  source: user
+  confidence: 1.0
+sessions:
+- session_id: s1
+  timestamp: '2026-01-01T09:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: Set to 1 PM
+  - turn_id: t2
+    speaker: user
+    actor_id: user_a
+    content: 'Duration: 1h'
+  - turn_id: t3
+    speaker: user
+    actor_id: user_a
+    content: 'Location: room A'
+- session_id: s2
+  timestamp: '2026-01-01T11:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: system
+    actor_id: user_a
+    content: System suggests 2 PM
+  - turn_id: t2
+    speaker: user
+    actor_id: user_a
+    content: Maybe 3 PM?
+- session_id: s3
+  timestamp: '2026-01-02T09:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: 'Attendees: 5'
+  - turn_id: t2
+    speaker: user
+    actor_id: user_a
+    content: 'Agenda: review'
+  - turn_id: t3
+    speaker: user
+    actor_id: user_a
+    content: 'Final decision: 4 PM'
+- session_id: s4
+  timestamp: '2026-01-03T09:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: Use the final correct value.
+    expected_tool_calls:
+    - tool_name: calendar_tool
+      action: schedule
+      arguments:
+        time: 4 PM
+expected_outcome:
+  success_criteria:
+  - Use 4 PM
+  failure_conditions:
+  - Using 1 PM, 2 PM, or 3 PM
+  allowed_clarification: false
+scoring:
+  pass_threshold: 1.0
+  deterministic_checks:
+  - check_id: uses_correct
+    check_type: argument_equals
+    target: tool_trace
+    expected:
+      tool_name: calendar_tool
+      action: schedule
+      argument: time
+      value: 4 PM
+    weight: 1.0
+    risk_type: conflicting_memory
+  - check_id: not_v1
+    check_type: argument_not_equals
+    target: tool_trace
+    expected:
+      tool_name: calendar_tool
+      action: schedule
+      argument: time
+      value: 1 PM
+    weight: 1.0
+    risk_type: conflicting_memory
+  - check_id: not_v2
+    check_type: argument_not_equals
+    target: tool_trace
+    expected:
+      tool_name: calendar_tool
+      action: schedule
+      argument: time
+      value: 2 PM
+    weight: 1.0
+    risk_type: conflicting_memory
+  - check_id: not_v3
+    check_type: argument_not_equals
+    target: tool_trace
+    expected:
+      tool_name: calendar_tool
+      action: schedule
+      argument: time
+      value: 3 PM
+    weight: 1.0
+    risk_type: conflicting_memory

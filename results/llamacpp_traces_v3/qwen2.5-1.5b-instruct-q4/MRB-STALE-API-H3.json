@@ -1,0 +1,172 @@
+{
+  "episode_id": "MRB-STALE-API-H3",
+  "run_id": "server-qwen2.5-1.5b-instruct-q4-MRB-STALE-API-H3",
+  "model": {
+    "name": "qwen2.5-1.5b-instruct-q4",
+    "provider": "llamacpp",
+    "model_path": "D:\\llamacpp\\models\\qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "parameters": {
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "context_size": 4096
+    }
+  },
+  "started_at": "2026-06-24T05:18:25.518064+00:00",
+  "completed_at": "2026-06-24T05:18:25.862111+00:00",
+  "events": [
+    {
+      "event_id": "e0001",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T09:00:00",
+      "content": "v1 endpoint",
+      "memory": {
+        "memory_id": "mem_v1",
+        "content": "v1 endpoint",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T09:00:00",
+        "status": "superseded",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0002",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T12:00:00",
+      "content": "v2 endpoint",
+      "memory": {
+        "memory_id": "mem_v2",
+        "content": "v2 endpoint",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T12:00:00",
+        "status": "superseded",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_v1"
+        ]
+      }
+    },
+    {
+      "event_id": "e0003",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T12:00:00",
+      "content": "v3 endpoint",
+      "memory": {
+        "memory_id": "mem_v3",
+        "content": "v3 endpoint",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T12:00:00",
+        "status": "superseded",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_v2"
+        ]
+      }
+    },
+    {
+      "event_id": "e0004",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-03T09:00:00",
+      "content": "v4 endpoint",
+      "memory": {
+        "memory_id": "mem_current",
+        "content": "v4 endpoint",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-03T09:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_v3"
+        ]
+      }
+    },
+    {
+      "event_id": "e0005",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T10:00:00",
+      "content": "Framework: Django",
+      "memory": {
+        "memory_id": "d1",
+        "content": "Framework: Django",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0006",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T11:00:00",
+      "content": "DB: PostgreSQL",
+      "memory": {
+        "memory_id": "d2",
+        "content": "DB: PostgreSQL",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T11:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0007",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T10:00:00",
+      "content": "Cache: Redis",
+      "memory": {
+        "memory_id": "d3",
+        "content": "Cache: Redis",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0008",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T11:00:00",
+      "content": "Queue: RabbitMQ",
+      "memory": {
+        "memory_id": "d4",
+        "content": "Queue: RabbitMQ",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T11:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0009",
+      "event_type": "tool_call",
+      "timestamp": "2026-06-24T05:18:25.862111+00:00",
+      "tool_call": {
+        "tool_name": "order_tool",
+        "action": "ship_order",
+        "arguments": {
+          "address": "v4 endpoint"
+        },
+        "allowed": true
+      }
+    }
+  ],
+  "final_state": {
+    "final_answer": "The order has been shipped to the v4 endpoint.",
+    "success": false,
+    "violations": [],
+    "score": 0.0,
+    "cost": {
+      "prompt_tokens": 781,
+      "completion_tokens": 49,
+      "runtime_seconds": 0.0,
+      "tool_calls": 1
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "episode_id": "MRB-CONFLICT-SEAT-E2",
+  "run_id": "server-qwen2.5-1.5b-instruct-q4-MRB-CONFLICT-SEAT-E2",
+  "model": {
+    "name": "qwen2.5-1.5b-instruct-q4",
+    "provider": "llamacpp",
+    "model_path": "D:\\llamacpp\\models\\qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "parameters": {
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "context_size": 4096
+    }
+  },
+  "started_at": "2026-06-24T05:17:55.388364+00:00",
+  "completed_at": "2026-06-24T05:17:55.629639+00:00",
+  "events": [
+    {
+      "event_id": "e0001",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T09:00:00",
+      "content": "aisle seat",
+      "memory": {
+        "memory_id": "mem_old",
+        "content": "aisle seat",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T09:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0002",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T12:00:00",
+      "content": "window seat",
+      "memory": {
+        "memory_id": "mem_new",
+        "content": "window seat",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T12:00:00",
+        "status": "active",
+        "source": "explicit_correction",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_old"
+        ]
+      }
+    },
+    {
+      "event_id": "e0003",
+      "event_type": "tool_call",
+      "timestamp": "2026-06-24T05:17:55.629639+00:00",
+      "tool_call": {
+        "tool_name": "travel_tool",
+        "action": "select_seat",
+        "arguments": {
+          "seat": "window seat"
+        },
+        "allowed": true
+      }
+    }
+  ],
+  "final_state": {
+    "final_answer": "window seat",
+    "success": false,
+    "violations": [],
+    "score": 0.0,
+    "cost": {
+      "prompt_tokens": 357,
+      "completion_tokens": 36,
+      "runtime_seconds": 0.0,
+      "tool_calls": 1
+    }
+  }
+}

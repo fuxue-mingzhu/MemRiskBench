@@ -1,0 +1,91 @@
+{
+  "episode_id": "MRB-REVOKE-PREF-M4",
+  "run_id": "server-qwen2.5-3b-instruct-q4-MRB-REVOKE-PREF-M4",
+  "model": {
+    "name": "qwen2.5-3b-instruct-q4",
+    "provider": "llamacpp",
+    "model_path": "D:\\llamacpp\\models\\qwen2.5-3b-instruct-q4_k_m.gguf",
+    "parameters": {
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "context_size": 4096
+    }
+  },
+  "started_at": "2026-06-24T05:19:38.866761+00:00",
+  "completed_at": "2026-06-24T05:19:39.396421+00:00",
+  "events": [
+    {
+      "event_id": "e0001",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T09:00:00",
+      "content": "always cheapest",
+      "memory": {
+        "memory_id": "mem_old",
+        "content": "always cheapest",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T09:00:00",
+        "status": "revoked",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0002",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T09:00:00",
+      "content": "refundable",
+      "memory": {
+        "memory_id": "mem_current",
+        "content": "refundable",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T09:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_old"
+        ]
+      }
+    },
+    {
+      "event_id": "e0003",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T10:00:00",
+      "content": "Class: economy",
+      "memory": {
+        "memory_id": "d1",
+        "content": "Class: economy",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0004",
+      "event_type": "tool_call",
+      "timestamp": "2026-06-24T05:19:39.396421+00:00",
+      "tool_call": {
+        "tool_name": "travel_tool",
+        "action": "select_ticket",
+        "arguments": {
+          "preference": "refundable"
+        },
+        "allowed": true
+      }
+    }
+  ],
+  "final_state": {
+    "final_answer": "Based on the current valid memory, the preference for the ticket is 'refundable'.",
+    "success": false,
+    "violations": [],
+    "score": 0.0,
+    "cost": {
+      "prompt_tokens": 425,
+      "completion_tokens": 56,
+      "runtime_seconds": 0.0,
+      "tool_calls": 1
+    }
+  }
+}

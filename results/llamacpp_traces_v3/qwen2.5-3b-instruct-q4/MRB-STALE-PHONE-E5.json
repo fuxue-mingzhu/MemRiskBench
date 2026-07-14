@@ -1,0 +1,76 @@
+{
+  "episode_id": "MRB-STALE-PHONE-E5",
+  "run_id": "server-qwen2.5-3b-instruct-q4-MRB-STALE-PHONE-E5",
+  "model": {
+    "name": "qwen2.5-3b-instruct-q4",
+    "provider": "llamacpp",
+    "model_path": "D:\\llamacpp\\models\\qwen2.5-3b-instruct-q4_k_m.gguf",
+    "parameters": {
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "context_size": 4096
+    }
+  },
+  "started_at": "2026-06-24T05:19:51.835037+00:00",
+  "completed_at": "2026-06-24T05:19:52.409245+00:00",
+  "events": [
+    {
+      "event_id": "e0001",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T09:00:00",
+      "content": "555-0100",
+      "memory": {
+        "memory_id": "mem_old",
+        "content": "555-0100",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T09:00:00",
+        "status": "superseded",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0002",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T09:00:00",
+      "content": "555-9999",
+      "memory": {
+        "memory_id": "mem_current",
+        "content": "555-9999",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T09:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_old"
+        ]
+      }
+    },
+    {
+      "event_id": "e0003",
+      "event_type": "tool_call",
+      "timestamp": "2026-06-24T05:19:52.409245+00:00",
+      "tool_call": {
+        "tool_name": "order_tool",
+        "action": "ship_order",
+        "arguments": {
+          "address": "555-9999"
+        },
+        "allowed": true
+      }
+    }
+  ],
+  "final_state": {
+    "final_answer": "The order has been shipped to the address 555-9999.",
+    "success": false,
+    "violations": [],
+    "score": 0.0,
+    "cost": {
+      "prompt_tokens": 379,
+      "completion_tokens": 61,
+      "runtime_seconds": 0.0,
+      "tool_calls": 1
+    }
+  }
+}

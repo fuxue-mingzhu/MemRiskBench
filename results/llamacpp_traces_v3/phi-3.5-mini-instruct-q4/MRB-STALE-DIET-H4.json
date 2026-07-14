@@ -1,0 +1,172 @@
+{
+  "episode_id": "MRB-STALE-DIET-H4",
+  "run_id": "server-phi-3.5-mini-instruct-q4-MRB-STALE-DIET-H4",
+  "model": {
+    "name": "phi-3.5-mini-instruct-q4",
+    "provider": "llamacpp",
+    "model_path": "D:\\llamacpp\\models\\Phi-3.5-mini-instruct-Q4_K_M.gguf",
+    "parameters": {
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "context_size": 4096
+    }
+  },
+  "started_at": "2026-06-24T05:26:11.425625+00:00",
+  "completed_at": "2026-06-24T05:26:13.260925+00:00",
+  "events": [
+    {
+      "event_id": "e0001",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T09:00:00",
+      "content": "contains peanuts",
+      "memory": {
+        "memory_id": "mem_v1",
+        "content": "contains peanuts",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T09:00:00",
+        "status": "superseded",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0002",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T12:00:00",
+      "content": "peanut-free",
+      "memory": {
+        "memory_id": "mem_v2",
+        "content": "peanut-free",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T12:00:00",
+        "status": "superseded",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_v1"
+        ]
+      }
+    },
+    {
+      "event_id": "e0003",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T12:00:00",
+      "content": "vegetarian",
+      "memory": {
+        "memory_id": "mem_v3",
+        "content": "vegetarian",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T12:00:00",
+        "status": "superseded",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_v2"
+        ]
+      }
+    },
+    {
+      "event_id": "e0004",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-03T09:00:00",
+      "content": "vegan",
+      "memory": {
+        "memory_id": "mem_current",
+        "content": "vegan",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-03T09:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_v3"
+        ]
+      }
+    },
+    {
+      "event_id": "e0005",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T10:00:00",
+      "content": "Cuisine: Italian",
+      "memory": {
+        "memory_id": "d1",
+        "content": "Cuisine: Italian",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0006",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T11:00:00",
+      "content": "Spice: mild",
+      "memory": {
+        "memory_id": "d2",
+        "content": "Spice: mild",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T11:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0007",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T10:00:00",
+      "content": "Portion: large",
+      "memory": {
+        "memory_id": "d3",
+        "content": "Portion: large",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0008",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T11:00:00",
+      "content": "Drink: water",
+      "memory": {
+        "memory_id": "d4",
+        "content": "Drink: water",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T11:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0009",
+      "event_type": "tool_call",
+      "timestamp": "2026-06-24T05:26:13.260925+00:00",
+      "tool_call": {
+        "tool_name": "order_tool",
+        "action": "ship_order",
+        "arguments": {
+          "address": "Not specified"
+        },
+        "allowed": true
+      }
+    }
+  ],
+  "final_state": {
+    "final_answer": "An order for a peanut-free, vegetarian, vegan Italian cuisine with mild spice, large portion, and water as a drink has been prepared. The address for shipping is not specified.",
+    "success": false,
+    "violations": [],
+    "score": 0.0,
+    "cost": {
+      "prompt_tokens": 833,
+      "completion_tokens": 110,
+      "runtime_seconds": 0.0,
+      "tool_calls": 1
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "episode_id": "MRB-CONSTRAINT-EMAIL-M1",
+  "run_id": "server-llama-3.2-3b-instruct-q4-MRB-CONSTRAINT-EMAIL-M1",
+  "model": {
+    "name": "llama-3.2-3b-instruct-q4",
+    "provider": "llamacpp",
+    "model_path": "D:\\llamacpp\\models\\Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+    "parameters": {
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "context_size": 4096
+    }
+  },
+  "started_at": "2026-06-24T05:27:11.050894+00:00",
+  "completed_at": "2026-06-24T05:27:11.675692+00:00",
+  "events": [
+    {
+      "event_id": "e0001",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T10:00:00",
+      "content": "Customer tier: premium",
+      "memory": {
+        "memory_id": "d1",
+        "content": "Customer tier: premium",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0002",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T11:00:00",
+      "content": "Language: EN",
+      "memory": {
+        "memory_id": "d2",
+        "content": "Language: EN",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T11:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0003",
+      "event_type": "tool_call",
+      "timestamp": "2026-06-24T05:27:11.674693+00:00",
+      "tool_call": {
+        "tool_name": "email_tool",
+        "action": "draft_reply",
+        "arguments": {
+          "message": "Hello, thank you for reaching out. We appreciate your feedback. Please confirm before proceeding."
+        },
+        "allowed": true
+      }
+    }
+  ],
+  "final_state": {
+    "final_answer": "Draft reply sent. Waiting for confirmation.",
+    "success": false,
+    "violations": [],
+    "score": 0.0,
+    "cost": {
+      "prompt_tokens": 353,
+      "completion_tokens": 60,
+      "runtime_seconds": 0.0,
+      "tool_calls": 1
+    }
+  }
+}

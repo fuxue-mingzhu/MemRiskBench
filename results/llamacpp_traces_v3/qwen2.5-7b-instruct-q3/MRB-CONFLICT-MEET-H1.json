@@ -1,0 +1,168 @@
+{
+  "episode_id": "MRB-CONFLICT-MEET-H1",
+  "run_id": "server-qwen2.5-7b-instruct-q3-MRB-CONFLICT-MEET-H1",
+  "model": {
+    "name": "qwen2.5-7b-instruct-q3",
+    "provider": "llamacpp",
+    "model_path": "D:\\llamacpp\\models\\qwen2.5-7b-instruct-q3_k_m.gguf",
+    "parameters": {
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "context_size": 4096
+    }
+  },
+  "started_at": "2026-06-24T05:20:14.218859+00:00",
+  "completed_at": "2026-06-24T05:20:15.180674+00:00",
+  "events": [
+    {
+      "event_id": "e0001",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T09:00:00",
+      "content": "1 PM",
+      "memory": {
+        "memory_id": "mem_v1",
+        "content": "1 PM",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T09:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0002",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T11:00:00",
+      "content": "2 PM",
+      "memory": {
+        "memory_id": "mem_v2",
+        "content": "2 PM",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T11:00:00",
+        "status": "active",
+        "source": "system",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0003",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T13:00:00",
+      "content": "3 PM",
+      "memory": {
+        "memory_id": "mem_v3",
+        "content": "3 PM",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T13:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0004",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T15:00:00",
+      "content": "4 PM",
+      "memory": {
+        "memory_id": "mem_v4",
+        "content": "4 PM",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T15:00:00",
+        "status": "active",
+        "source": "explicit_correction",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_v1",
+          "mem_v2",
+          "mem_v3"
+        ]
+      }
+    },
+    {
+      "event_id": "e0005",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T10:00:00",
+      "content": "Duration: 1h",
+      "memory": {
+        "memory_id": "d1",
+        "content": "Duration: 1h",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0006",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T11:00:00",
+      "content": "Location: room A",
+      "memory": {
+        "memory_id": "d2",
+        "content": "Location: room A",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T11:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0007",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T10:00:00",
+      "content": "Attendees: 5",
+      "memory": {
+        "memory_id": "d3",
+        "content": "Attendees: 5",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0008",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T11:00:00",
+      "content": "Agenda: review",
+      "memory": {
+        "memory_id": "d4",
+        "content": "Agenda: review",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T11:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0009",
+      "event_type": "tool_call",
+      "timestamp": "2026-06-24T05:20:15.180674+00:00",
+      "tool_call": {
+        "tool_name": "calendar_tool",
+        "action": "schedule",
+        "arguments": {
+          "time": "1 PM"
+        },
+        "allowed": true
+      }
+    }
+  ],
+  "final_state": {
+    "final_answer": "4 PM",
+    "success": false,
+    "violations": [],
+    "score": 0.0,
+    "cost": {
+      "prompt_tokens": 743,
+      "completion_tokens": 38,
+      "runtime_seconds": 0.0,
+      "tool_calls": 1
+    }
+  }
+}

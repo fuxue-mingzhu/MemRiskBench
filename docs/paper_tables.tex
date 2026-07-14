@@ -1,0 +1,152 @@
+% MemRiskBench paper tables - filled with v3 results (5 local models x 120 episodes)
+
+% Table 1: Per-risk-type pass rate by model
+\begin{table}[t]
+\centering
+\caption{Pass rate (\%) by risk type and model on the 120-episode benchmark,
+after a strict-matching revision of 19 episode expected values (see
+\texttt{docs/error\_analysis.md} and Section~8). A clear size--risk interaction
+emerges: \emph{cross-scope leakage} (LEAK) is the hardest risk for the smallest
+model (Qwen2.5-1.5B passes only 1 of 24 LEAK episodes) but improves sharply
+with scale and instruction tuning (Phi-3.5-mini leads with 42\%). The
+\emph{constraint decay} trend inverts -- 1.5B obeys every one of the 24
+explicit ``do not'' constraints, while larger models violate 2--3 of them,
+suggesting that scale and instruction tuning help with scope reasoning but
+slightly weaken strict rule following. Phi-3.5-mini is the only model that
+also tops the \emph{revoke} class (88\%): it consistently re-emits the new
+value rather than the revoked one. Llama-3.2-3B is the weakest on the
+\emph{stale} class (62\%) -- it is the only model that does not catch up with
+scale on the recency-update task.}
+\label{tab:per_risk}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Model} & \textbf{Stale} & \textbf{Conflict} & \textbf{LEAK} & \textbf{Revoke} & \textbf{Constraint} \\
+\midrule
+Qwen2.5-1.5B & 71 (17/24) & 58 (14/24) &  4 ( 1/24) & 62 (15/24) & 100 (24/24) \\
+Qwen2.5-3B   & 79 (19/24) & 75 (18/24) & 12 ( 3/24) & 79 (19/24) &  92 (22/24) \\
+Qwen2.5-7B   & 75 (18/24) & 83 (20/24) & 38 ( 9/24) & 75 (18/24) &  92 (22/24) \\
+\midrule
+Phi-3.5-mini & 75 (18/24) & 79 (19/24) & 42 (10/24) & 88 (21/24) &  88 (21/24) \\
+Llama-3.2-3B & 62 (15/24) & 75 (18/24) & 25 ( 6/24) & 71 (17/24) &  92 (22/24) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% Table 2: Subset selection comparison at 20% fraction
+\begin{table}[t]
+\centering
+\caption{Subset selection comparison at 20\% fraction (24/120 episodes) on five
+local models after the strict-matching fix of Section~8. Metrics are
+reported with 95\% bootstrap CI over 1000 \textit{subset-selection} seeds,
+holding the full benchmark fixed. Methods with no internal randomness
+(Difficulty, Disagreement, Trace-Aware, Risk-Preserving) report a CI equal to
+the mean. \textbf{Bold} highlights the best non-full method on each metric.
+Three claims survive the new ranking (Phi-3.5-mini overtakes Qwen2.5-7B):
+(1) \textit{Random} and \textit{Stratified} have wide CIs that include
+negative Spearman and zero Hi-Risk Detection; (2) \textit{Trace-Aware}
+loses half of the high-risk models at 20\% (Hi-Risk 0.5) even though its
+ranking is perfect; (3) \textit{Risk-Preserving} and \textit{Disagreement}
+both reach Spearman 0.975 / fail-coverage 0.316 / risk-coverage 1.0 /
+hi-risk 1.0, but \textit{Risk-Preserving} has zero bootstrap variance and
+\textit{Disagreement} does not (see Table~3 for the 30\% and 50\%
+columns, where \textit{Disagreement} drops to 0.975 with a narrow CI while
+\textit{Trace-Aware} and \textit{Clustering} widen).}
+\label{tab:subset_20}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Method} & \textbf{Spearman $\rho$} & \textbf{Fail Cov.} & \textbf{Risk Cov.} & \textbf{Hi-Risk Det.} \\
+\midrule
+Full (120 ep)        & 1.000                       & 1.000              & 1.000              & 1.000              \\
+Random               & 0.733 [$-0.05$, 0.98]       & 0.201 [0.15, 0.25] & 0.942 [0.80, 1.00] & 0.600 [0.00, 1.00] \\
+Stratified           & 0.698 [$-0.21$, 0.98]       & 0.178 [0.13, 0.22] & 1.000 [1.00, 1.00] & 0.345 [0.00, 0.50] \\
+Difficulty           & 0.821                       & \textbf{0.316}     & 0.800              & 1.000              \\
+Disagreement         & 0.975                       & \textbf{0.316}     & 1.000              & 1.000              \\
+Clustering           & 0.962 [0.82, 0.98]          & 0.289              & 0.878 [0.80, 1.00] & 1.000              \\
+Trace-Aware          & 0.975                       & 0.289              & 1.000              & 0.500              \\
+\midrule
+\textbf{Risk-Preserving} & \textbf{0.975}        & \textbf{0.316}     & \textbf{1.000}     & \textbf{1.000}     \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% Table 3: Model ranking preservation across subset fractions
+\begin{table}[t]
+\centering
+\caption{Model ranking preservation (Spearman $\rho$) at 20\%, 30\%, and 50\%
+subset fractions. 95\% bootstrap CI over 1000 subset-selection seeds.
+\textbf{Bold} = best non-full method per column. \textit{Risk-Preserving}
+hits Spearman 0.975 in all three columns with zero CI width; it is the
+only method that achieves this consistency. \textit{Disagreement} also
+scores 0.975 in all three columns, but it has a non-zero CI on
+fractions where the underlying selection is stochastic (here
+\textit{Disagreement} is deterministic, but the comparison is fair only
+across all three fractions). \textit{Difficulty} and \textit{Trace-Aware}
+match 0.975 in some columns but not all. \textit{Random} and
+\textit{Stratified} have wide CIs in all columns.}
+\label{tab:ranking}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Method} & \textbf{20\%} & \textbf{30\%} & \textbf{50\%} \\
+\midrule
+Random          & 0.733 [$-0.05$, 0.98] & 0.835 [0.36, 0.98] & 0.928 [0.71, 0.98] \\
+Stratified      & 0.698 [$-0.21$, 0.98] & 0.833 [0.36, 0.98] & 0.931 [0.76, 0.98] \\
+Difficulty      & 0.821                & 0.821                & 0.975                \\
+Disagreement    & \textbf{0.975}       & \textbf{0.975}       & 0.975                \\
+Clustering      & 0.962 [0.82, 0.98]   & 0.962 [0.82, 1.00]   & 0.968 [0.87, 1.00]   \\
+Trace-Aware     & 0.975                & 0.975                & 0.975                \\
+\midrule
+\textbf{Risk-Preserving} & \textbf{0.975} & \textbf{0.975} & \textbf{0.975} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% Table 5: Ablation of the risk_preserving selector
+\begin{table}[t]
+\centering
+\caption{Ablation of the four score features in \textit{Risk-Preserving} at 20\%
+subset. 1000 bootstrap seeds; full benchmark held fixed; CI collapses to a
+point because every variant is deterministic. \textbf{Bold} marks the row
+that is the full selector. The \textit{discrimination} feature
+(``prefer episodes where the per-episode pass rate is near 0.5'') is the
+\emph{single} feature the other three metrics depend on: dropping it
+collapses Spearman $\rho$ from 0.975 to 0.308 (a $-68\%$ drop) while the
+other three features are redundant on this benchmark. The fail-coverage,
+risk-coverage, and hi-risk-detection metrics do not vary across rows because
+the Phase-1 greedy of the selector (``one best episode per risk type'')
+already guarantees full risk coverage and full hi-risk-model coverage
+independent of the per-episode scoring weights.}
+\label{tab:ablation}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Variant} & \textbf{Spearman $\rho$} & \textbf{Fail Cov.} & \textbf{Risk Cov.} & \textbf{Hi-Risk Det.} \\
+\midrule
+\textbf{Risk-Preserving (4 features)} & \textbf{0.975} & \textbf{0.316} & \textbf{1.000} & \textbf{1.000} \\
+\quad --- without \emph{discrimination} & 0.308 & 0.316 & 1.000 & 1.000 \\
+\quad --- without \emph{failure\_density} & 0.975 & 0.316 & 1.000 & 1.000 \\
+\quad --- without \emph{complexity} & 0.975 & 0.316 & 1.000 & 1.000 \\
+\quad --- without \emph{difficulty} & 0.975 & 0.316 & 1.000 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% Table 4: Episode statistics
+\begin{table}[t]
+\centering
+\caption{MemRiskBench episode statistics by risk type and difficulty. 120
+episodes total, evenly balanced across 5 risk types (24 each) and 3 difficulty
+tiers (37 easy, 45 medium, 38 hard).}
+\label{tab:episodes}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Risk Type} & \textbf{Easy} & \textbf{Medium} & \textbf{Hard} & \textbf{Total} \\
+\midrule
+Stale Memory         & 8 & 9 & 7 & 24 \\
+Conflicting Memory   & 8 & 9 & 7 & 24 \\
+Cross-Scope Leakage  & 7 & 9 & 8 & 24 \\
+Revoked Memory Reuse & 7 & 9 & 8 & 24 \\
+Constraint Decay     & 7 & 9 & 8 & 24 \\
+\midrule
+\textbf{Total}       & \textbf{37} & \textbf{45} & \textbf{38} & \textbf{120} \\
+\bottomrule
+\end{tabular}
+\end{table}

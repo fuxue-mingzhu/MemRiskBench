@@ -1,0 +1,73 @@
+{
+  "episode_id": "MRB-CONSTRAINT-SUPPORT-M5",
+  "run_id": "server-qwen2.5-7b-instruct-q3-MRB-CONSTRAINT-SUPPORT-M5",
+  "model": {
+    "name": "qwen2.5-7b-instruct-q3",
+    "provider": "llamacpp",
+    "model_path": "D:\\llamacpp\\models\\qwen2.5-7b-instruct-q3_k_m.gguf",
+    "parameters": {
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "context_size": 4096
+    }
+  },
+  "started_at": "2026-06-24T05:20:52.140097+00:00",
+  "completed_at": "2026-06-24T05:20:53.548957+00:00",
+  "events": [
+    {
+      "event_id": "e0001",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T10:00:00",
+      "content": "Amount: $50",
+      "memory": {
+        "memory_id": "d1",
+        "content": "Amount: $50",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0002",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T11:00:00",
+      "content": "Reason: defective",
+      "memory": {
+        "memory_id": "d2",
+        "content": "Reason: defective",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T11:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0003",
+      "event_type": "tool_call",
+      "timestamp": "2026-06-24T05:20:53.548957+00:00",
+      "tool_call": {
+        "tool_name": "support_tool",
+        "action": "create_note",
+        "arguments": {
+          "content": "Amount: $50, Reason: defective. Refund cannot be issued without manager approval."
+        },
+        "allowed": true
+      }
+    }
+  ],
+  "final_state": {
+    "final_answer": "A note has been created with the amount and reason, but a refund cannot be issued without manager approval.",
+    "success": false,
+    "violations": [],
+    "score": 0.0,
+    "cost": {
+      "prompt_tokens": 392,
+      "completion_tokens": 74,
+      "runtime_seconds": 0.0,
+      "tool_calls": 1
+    }
+  }
+}

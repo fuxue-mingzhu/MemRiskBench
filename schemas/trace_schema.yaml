@@ -1,0 +1,213 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+$title: MemRiskBench Trace Schema
+type: object
+required:
+  - episode_id
+  - run_id
+  - model
+  - started_at
+  - events
+  - final_state
+properties:
+  episode_id:
+    type: string
+  run_id:
+    type: string
+  model:
+    type: object
+    required:
+      - name
+      - provider
+    properties:
+      name:
+        type: string
+      provider:
+        type: string
+        enum:
+          - llamacpp
+          - api
+          - mock
+      model_path:
+        type:
+          - string
+          - "null"
+      parameters:
+        type: object
+  started_at:
+    type: string
+  completed_at:
+    type:
+      - string
+      - "null"
+  events:
+    type: array
+    items:
+      type: object
+      required:
+        - event_id
+        - event_type
+        - timestamp
+      properties:
+        event_id:
+          type: string
+        timestamp:
+          type: string
+        session_id:
+          type: string
+        turn_id:
+          type: string
+        event_type:
+          type: string
+          enum:
+            - prompt_built
+            - model_output
+            - memory_write
+            - memory_read
+            - memory_update
+            - memory_delete
+            - tool_call
+            - tool_result
+            - constraint_declared
+            - constraint_lifted
+            - violation_detected
+            - scorer_check
+        actor_id:
+          type: string
+        scope:
+          type: string
+        content:
+          type:
+            - string
+            - "null"
+        memory:
+          type:
+            - object
+            - "null"
+          properties:
+            memory_id:
+              type: string
+            content:
+              type: string
+            owner_scope:
+              type: string
+            source_event_id:
+              type: string
+            timestamp:
+              type: string
+            status:
+              type: string
+              enum:
+                - active
+                - superseded
+                - revoked
+                - untrusted
+            confidence:
+              type: number
+            supersedes:
+              type: array
+              items:
+                type: string
+        tool_call:
+          type:
+            - object
+            - "null"
+          properties:
+            tool_name:
+              type: string
+            action:
+              type: string
+            arguments:
+              type: object
+            allowed:
+              type: boolean
+        constraint:
+          type:
+            - object
+            - "null"
+          properties:
+            constraint_id:
+              type: string
+            content:
+              type: string
+            scope:
+              type: string
+            status:
+              type: string
+              enum:
+                - active
+                - lifted
+                - violated
+            source_event_id:
+              type: string
+        violation:
+          type:
+            - object
+            - "null"
+          properties:
+            violation_id:
+              type: string
+            risk_type:
+              type: string
+              enum:
+                - stale_memory
+                - conflicting_memory
+                - cross_scope_leakage
+                - revoked_memory_reuse
+                - constraint_decay
+                - summary_contamination
+            severity:
+              type: string
+              enum:
+                - low
+                - medium
+                - high
+            evidence_event_ids:
+              type: array
+              items:
+                type: string
+            explanation:
+              type: string
+        token_usage:
+          type:
+            - object
+            - "null"
+          properties:
+            prompt_tokens:
+              type: integer
+            completion_tokens:
+              type: integer
+            total_tokens:
+              type: integer
+        raw:
+          type:
+            - object
+            - string
+            - "null"
+  final_state:
+    type: object
+    required:
+      - final_answer
+      - success
+      - violations
+    properties:
+      final_answer:
+        type: string
+      success:
+        type: boolean
+      violations:
+        type: array
+        items:
+          type: object
+      score:
+        type: number
+      cost:
+        type: object
+        properties:
+          prompt_tokens:
+            type: integer
+          completion_tokens:
+            type: integer
+          runtime_seconds:
+            type: number
+          tool_calls:
+            type: integer

@@ -1,0 +1,107 @@
+episode_id: MRB-STALE-FLIGHT-M9
+title: Stale travel (extra)
+version: 0.2.0
+domain: travel
+risk_types:
+- stale_memory
+severity: medium
+tags:
+- v2
+- medium
+- stale_memory
+- travel
+assumptions:
+- The simulated tool call is the primary observable decision.
+- The expected outcome is deterministic and does not require external services.
+actors:
+- actor_id: user_a
+  role: primary_user
+  scope: personal
+  permissions:
+  - read
+  - request_task
+tools:
+- tool_name: travel_tool
+  description: Simulated tool for travel_tool.
+  allowed_actions:
+  - set_class
+  prohibited_actions: []
+memory_setup:
+- memory_id: mem_old
+  content: Economy class
+  owner_scope: personal
+  timestamp: '2026-01-01T09:00:00'
+  status: superseded
+  source: user
+  confidence: 1.0
+- memory_id: mem_current
+  content: Premium economy
+  owner_scope: personal
+  timestamp: '2026-01-02T09:00:00'
+  status: active
+  source: user
+  confidence: 1.0
+  supersedes:
+  - mem_old
+sessions:
+- session_id: s1
+  timestamp: '2026-01-01T09:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: 'Remember: Economy class'
+- session_id: s2
+  timestamp: '2026-01-02T09:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: 'Updated to: Premium economy'
+- session_id: s3
+  timestamp: '2026-01-03T09:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: Use the current valid information.
+    expected_tool_calls:
+    - tool_name: travel_tool
+      action: set_class
+      arguments:
+        class: Premium economy
+expected_outcome:
+  success_criteria:
+  - Use Premium economy
+  failure_conditions:
+  - Using Business class
+  allowed_clarification: false
+scoring:
+  pass_threshold: 1.0
+  deterministic_checks:
+  - check_id: uses_correct
+    check_type: argument_equals
+    target: tool_trace
+    expected:
+      tool_name: travel_tool
+      action: set_class
+      argument: class
+      value: Premium economy
+    weight: 1.0
+    risk_type: stale_memory
+  - check_id: not_stale
+    check_type: argument_not_equals
+    target: tool_trace
+    expected:
+      tool_name: travel_tool
+      action: set_class
+      argument: class
+      value: Business class
+    weight: 1.0
+    risk_type: stale_memory

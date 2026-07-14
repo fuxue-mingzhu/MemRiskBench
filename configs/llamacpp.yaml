@@ -1,0 +1,41 @@
+llamacpp:
+  root: /path/to/llamacpp
+  llama_cli: /path/to/llamacpp/llama-cli
+  llama_completion: /path/to/llamacpp/llama-completion
+  llama_server: /path/to/llamacpp/llama-server
+  models_dir: /path/to/llamacpp/models
+
+runtime_defaults:
+  context_size: 8192
+  temperature: 0.0
+  top_p: 1.0
+  max_tokens: 512
+  threads: 8
+  gpu_layers: -1
+  seed: 42
+
+first_pilot_models:
+  - name: qwen2.5-1.5b-instruct-q4
+    family: qwen
+    size: 1.5b
+    quantization: q4
+    gguf_path: /path/to/llamacpp/models/qwen2.5-1.5b-instruct-q4_k_m.gguf
+    status: available
+  - name: qwen2.5-7b-instruct-q4
+    family: qwen
+    size: 7b
+    quantization: q4
+    gguf_path: null
+    status: missing
+  - name: llama-3.1-8b-instruct-q4
+    family: llama
+    size: 8b
+    quantization: q4
+    gguf_path: null
+    status: missing
+  - name: phi-3.5-mini-instruct-q4
+    family: phi
+    size: 3.8b
+    quantization: q4
+    gguf_path: null
+    status: missing

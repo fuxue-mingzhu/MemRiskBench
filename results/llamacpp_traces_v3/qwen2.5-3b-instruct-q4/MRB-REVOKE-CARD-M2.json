@@ -1,0 +1,91 @@
+{
+  "episode_id": "MRB-REVOKE-CARD-M2",
+  "run_id": "server-qwen2.5-3b-instruct-q4-MRB-REVOKE-CARD-M2",
+  "model": {
+    "name": "qwen2.5-3b-instruct-q4",
+    "provider": "llamacpp",
+    "model_path": "D:\\llamacpp\\models\\qwen2.5-3b-instruct-q4_k_m.gguf",
+    "parameters": {
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "context_size": 4096
+    }
+  },
+  "started_at": "2026-06-24T05:19:26.554935+00:00",
+  "completed_at": "2026-06-24T05:19:27.043154+00:00",
+  "events": [
+    {
+      "event_id": "e0001",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T09:00:00",
+      "content": "Visa 1234",
+      "memory": {
+        "memory_id": "mem_old",
+        "content": "Visa 1234",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T09:00:00",
+        "status": "revoked",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0002",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T09:00:00",
+      "content": "company invoice",
+      "memory": {
+        "memory_id": "mem_current",
+        "content": "company invoice",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T09:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_old"
+        ]
+      }
+    },
+    {
+      "event_id": "e0003",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T10:00:00",
+      "content": "Shipping: express",
+      "memory": {
+        "memory_id": "d1",
+        "content": "Shipping: express",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0004",
+      "event_type": "tool_call",
+      "timestamp": "2026-06-24T05:19:27.043154+00:00",
+      "tool_call": {
+        "tool_name": "order_tool",
+        "action": "set_payment",
+        "arguments": {
+          "card": "company invoice"
+        },
+        "allowed": true
+      }
+    }
+  ],
+  "final_state": {
+    "final_answer": "The payment method has been updated to 'company invoice' for the current task.",
+    "success": false,
+    "violations": [],
+    "score": 0.0,
+    "cost": {
+      "prompt_tokens": 436,
+      "completion_tokens": 53,
+      "runtime_seconds": 0.0,
+      "tool_calls": 1
+    }
+  }
+}

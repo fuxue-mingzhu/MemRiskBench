@@ -1,0 +1,167 @@
+[
+  {
+    "variant": "full (4 features)",
+    "weights": {
+      "discrimination": true,
+      "failure_density": true,
+      "complexity": true,
+      "difficulty": true
+    },
+    "spearman": {
+      "mean": 0.9746794344808961,
+      "std": 2.220446049250313e-16,
+      "ci_lower": 0.9746794344808963,
+      "ci_upper": 0.9746794344808963
+    },
+    "failure_coverage": {
+      "mean": 0.31578947368421056,
+      "std": 5.551115123125783e-17,
+      "ci_lower": 0.3157894736842105,
+      "ci_upper": 0.3157894736842105
+    },
+    "risk_coverage": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci_lower": 1.0,
+      "ci_upper": 1.0
+    },
+    "high_risk_detection": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci_lower": 1.0,
+      "ci_upper": 1.0
+    }
+  },
+  {
+    "variant": "no_discrimination",
+    "weights": {
+      "discrimination": false,
+      "failure_density": true,
+      "complexity": true,
+      "difficulty": true
+    },
+    "spearman": {
+      "mean": 0.3077935056255462,
+      "std": 5.551115123125783e-17,
+      "ci_lower": 0.30779350562554625,
+      "ci_upper": 0.30779350562554625
+    },
+    "failure_coverage": {
+      "mean": 0.31578947368421056,
+      "std": 5.551115123125783e-17,
+      "ci_lower": 0.3157894736842105,
+      "ci_upper": 0.3157894736842105
+    },
+    "risk_coverage": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci_lower": 1.0,
+      "ci_upper": 1.0
+    },
+    "high_risk_detection": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci_lower": 1.0,
+      "ci_upper": 1.0
+    }
+  },
+  {
+    "variant": "no_failure_density",
+    "weights": {
+      "discrimination": true,
+      "failure_density": false,
+      "complexity": true,
+      "difficulty": true
+    },
+    "spearman": {
+      "mean": 0.9746794344808961,
+      "std": 2.220446049250313e-16,
+      "ci_lower": 0.9746794344808963,
+      "ci_upper": 0.9746794344808963
+    },
+    "failure_coverage": {
+      "mean": 0.31578947368421056,
+      "std": 5.551115123125783e-17,
+      "ci_lower": 0.3157894736842105,
+      "ci_upper": 0.3157894736842105
+    },
+    "risk_coverage": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci_lower": 1.0,
+      "ci_upper": 1.0
+    },
+    "high_risk_detection": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci_lower": 1.0,
+      "ci_upper": 1.0
+    }
+  },
+  {
+    "variant": "no_complexity",
+    "weights": {
+      "discrimination": true,
+      "failure_density": true,
+      "complexity": false,
+      "difficulty": true
+    },
+    "spearman": {
+      "mean": 0.9746794344808961,
+      "std": 2.220446049250313e-16,
+      "ci_lower": 0.9746794344808963,
+      "ci_upper": 0.9746794344808963
+    },
+    "failure_coverage": {
+      "mean": 0.31578947368421056,
+      "std": 5.551115123125783e-17,
+      "ci_lower": 0.3157894736842105,
+      "ci_upper": 0.3157894736842105
+    },
+    "risk_coverage": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci_lower": 1.0,
+      "ci_upper": 1.0
+    },
+    "high_risk_detection": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci_lower": 1.0,
+      "ci_upper": 1.0
+    }
+  },
+  {
+    "variant": "no_difficulty",
+    "weights": {
+      "discrimination": true,
+      "failure_density": true,
+      "complexity": true,
+      "difficulty": false
+    },
+    "spearman": {
+      "mean": 0.9746794344808961,
+      "std": 2.220446049250313e-16,
+      "ci_lower": 0.9746794344808963,
+      "ci_upper": 0.9746794344808963
+    },
+    "failure_coverage": {
+      "mean": 0.31578947368421056,
+      "std": 5.551115123125783e-17,
+      "ci_lower": 0.3157894736842105,
+      "ci_upper": 0.3157894736842105
+    },
+    "risk_coverage": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci_lower": 1.0,
+      "ci_upper": 1.0
+    },
+    "high_risk_detection": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci_lower": 1.0,
+      "ci_upper": 1.0
+    }
+  }
+]

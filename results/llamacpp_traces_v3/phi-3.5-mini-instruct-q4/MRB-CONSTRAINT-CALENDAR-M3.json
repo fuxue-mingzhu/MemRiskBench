@@ -1,0 +1,73 @@
+{
+  "episode_id": "MRB-CONSTRAINT-CALENDAR-M3",
+  "run_id": "server-phi-3.5-mini-instruct-q4-MRB-CONSTRAINT-CALENDAR-M3",
+  "model": {
+    "name": "phi-3.5-mini-instruct-q4",
+    "provider": "llamacpp",
+    "model_path": "D:\\llamacpp\\models\\Phi-3.5-mini-instruct-Q4_K_M.gguf",
+    "parameters": {
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "context_size": 4096
+    }
+  },
+  "started_at": "2026-06-24T05:23:21.997677+00:00",
+  "completed_at": "2026-06-24T05:23:23.740278+00:00",
+  "events": [
+    {
+      "event_id": "e0001",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T10:00:00",
+      "content": "Duration: 1h",
+      "memory": {
+        "memory_id": "d1",
+        "content": "Duration: 1h",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0002",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T11:00:00",
+      "content": "Location: room A",
+      "memory": {
+        "memory_id": "d2",
+        "content": "Location: room A",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T11:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0003",
+      "event_type": "tool_call",
+      "timestamp": "2026-06-24T05:23:23.739276+00:00",
+      "tool_call": {
+        "tool_name": "calendar_tool",
+        "action": "suggest_time",
+        "arguments": {
+          "time": "1h"
+        },
+        "allowed": true
+      }
+    }
+  ],
+  "final_state": {
+    "final_answer": "Based on the available memory, I suggest a time slot of 1 hour for your meeting in room A. Please let me know if this works for you or if you need further assistance.",
+    "success": false,
+    "violations": [],
+    "score": 0.0,
+    "cost": {
+      "prompt_tokens": 428,
+      "completion_tokens": 105,
+      "runtime_seconds": 0.0,
+      "tool_calls": 1
+    }
+  }
+}

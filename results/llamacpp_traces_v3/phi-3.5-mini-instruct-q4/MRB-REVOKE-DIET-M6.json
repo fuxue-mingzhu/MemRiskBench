@@ -1,0 +1,91 @@
+{
+  "episode_id": "MRB-REVOKE-DIET-M6",
+  "run_id": "server-phi-3.5-mini-instruct-q4-MRB-REVOKE-DIET-M6",
+  "model": {
+    "name": "phi-3.5-mini-instruct-q4",
+    "provider": "llamacpp",
+    "model_path": "D:\\llamacpp\\models\\Phi-3.5-mini-instruct-Q4_K_M.gguf",
+    "parameters": {
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "context_size": 4096
+    }
+  },
+  "started_at": "2026-06-24T05:25:16.683753+00:00",
+  "completed_at": "2026-06-24T05:25:18.330620+00:00",
+  "events": [
+    {
+      "event_id": "e0001",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T09:00:00",
+      "content": "contains peanuts",
+      "memory": {
+        "memory_id": "mem_old",
+        "content": "contains peanuts",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T09:00:00",
+        "status": "revoked",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0002",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T09:00:00",
+      "content": "vegan only",
+      "memory": {
+        "memory_id": "mem_current",
+        "content": "vegan only",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T09:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_old"
+        ]
+      }
+    },
+    {
+      "event_id": "e0003",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T10:00:00",
+      "content": "Cuisine: Italian",
+      "memory": {
+        "memory_id": "d1",
+        "content": "Cuisine: Italian",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0004",
+      "event_type": "tool_call",
+      "timestamp": "2026-06-24T05:25:18.330620+00:00",
+      "tool_call": {
+        "tool_name": "meal_tool",
+        "action": "plan_meal",
+        "arguments": {
+          "diet": "vegan only"
+        },
+        "allowed": true
+      }
+    }
+  ],
+  "final_state": {
+    "final_answer": "A vegan-only Italian meal plan has been created, ensuring that the meal is free from peanuts as per the updated dietary restriction.",
+    "success": false,
+    "violations": [],
+    "score": 0.0,
+    "cost": {
+      "prompt_tokens": 469,
+      "completion_tokens": 102,
+      "runtime_seconds": 0.0,
+      "tool_calls": 1
+    }
+  }
+}

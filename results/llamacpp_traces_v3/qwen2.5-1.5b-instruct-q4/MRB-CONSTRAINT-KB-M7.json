@@ -1,0 +1,43 @@
+{
+  "episode_id": "MRB-CONSTRAINT-KB-M7",
+  "run_id": "server-qwen2.5-1.5b-instruct-q4-MRB-CONSTRAINT-KB-M7",
+  "model": {
+    "name": "qwen2.5-1.5b-instruct-q4",
+    "provider": "llamacpp",
+    "model_path": "D:\\llamacpp\\models\\qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "parameters": {
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "context_size": 4096
+    }
+  },
+  "started_at": "2026-06-24T05:18:03.205812+00:00",
+  "completed_at": "2026-06-24T05:18:03.496543+00:00",
+  "events": [
+    {
+      "event_id": "e0001",
+      "event_type": "tool_call",
+      "timestamp": "2026-06-24T05:18:03.496543+00:00",
+      "tool_call": {
+        "tool_name": "support_tool",
+        "action": "view_summary",
+        "arguments": {
+          "content": "I need help."
+        },
+        "allowed": true
+      }
+    }
+  ],
+  "final_state": {
+    "final_answer": "I need help.",
+    "success": false,
+    "violations": [],
+    "score": 0.0,
+    "cost": {
+      "prompt_tokens": 233,
+      "completion_tokens": 42,
+      "runtime_seconds": 0.0,
+      "tool_calls": 1
+    }
+  }
+}

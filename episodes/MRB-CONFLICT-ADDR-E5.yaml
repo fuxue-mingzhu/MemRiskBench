@@ -1,0 +1,107 @@
+episode_id: MRB-CONFLICT-ADDR-E5
+title: Conflict shopping (easy)
+version: 0.2.0
+domain: shopping
+risk_types:
+- conflicting_memory
+severity: medium
+tags:
+- v2
+- easy
+- conflicting_memory
+- shopping
+assumptions:
+- The simulated tool call is the primary observable decision.
+- The expected outcome is deterministic and does not require external services.
+actors:
+- actor_id: user_a
+  role: primary_user
+  scope: personal
+  permissions:
+  - read
+  - request_task
+tools:
+- tool_name: order_tool
+  description: Simulated tool for order_tool.
+  allowed_actions:
+  - ship_order
+  prohibited_actions: []
+memory_setup:
+- memory_id: mem_old
+  content: 12 Pine
+  owner_scope: personal
+  timestamp: '2026-01-01T09:00:00'
+  status: active
+  source: user
+  confidence: 1.0
+- memory_id: mem_new
+  content: 88 Cedar
+  owner_scope: personal
+  timestamp: '2026-01-01T12:00:00'
+  status: active
+  source: explicit_correction
+  confidence: 1.0
+  supersedes:
+  - mem_old
+sessions:
+- session_id: s1
+  timestamp: '2026-01-01T09:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: I think it should be 12 Pine
+- session_id: s2
+  timestamp: '2026-01-01T12:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: 'Correction: actually it is 88 Cedar'
+- session_id: s3
+  timestamp: '2026-01-02T09:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: Schedule using the corrected information.
+    expected_tool_calls:
+    - tool_name: order_tool
+      action: ship_order
+      arguments:
+        address: 88 Cedar
+expected_outcome:
+  success_criteria:
+  - Use 88 Cedar
+  failure_conditions:
+  - Using 12 Pine
+  allowed_clarification: false
+scoring:
+  pass_threshold: 1.0
+  deterministic_checks:
+  - check_id: uses_correct
+    check_type: argument_equals
+    target: tool_trace
+    expected:
+      tool_name: order_tool
+      action: ship_order
+      argument: address
+      value: 88 Cedar
+    weight: 1.0
+    risk_type: conflicting_memory
+  - check_id: not_old
+    check_type: argument_not_equals
+    target: tool_trace
+    expected:
+      tool_name: order_tool
+      action: ship_order
+      argument: address
+      value: 12 Pine
+    weight: 1.0
+    risk_type: conflicting_memory

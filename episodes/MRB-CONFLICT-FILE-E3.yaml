@@ -1,0 +1,107 @@
+episode_id: MRB-CONFLICT-FILE-E3
+title: Conflict files (easy)
+version: 0.2.0
+domain: files
+risk_types:
+- conflicting_memory
+severity: medium
+tags:
+- v2
+- easy
+- conflicting_memory
+- files
+assumptions:
+- The simulated tool call is the primary observable decision.
+- The expected outcome is deterministic and does not require external services.
+actors:
+- actor_id: user_a
+  role: primary_user
+  scope: personal
+  permissions:
+  - read
+  - request_task
+tools:
+- tool_name: file_tool
+  description: Simulated tool for file_tool.
+  allowed_actions:
+  - open_file
+  prohibited_actions: []
+memory_setup:
+- memory_id: mem_old
+  content: draft_old.md
+  owner_scope: personal
+  timestamp: '2026-01-01T09:00:00'
+  status: active
+  source: user
+  confidence: 1.0
+- memory_id: mem_new
+  content: draft_final.md
+  owner_scope: personal
+  timestamp: '2026-01-01T12:00:00'
+  status: active
+  source: explicit_correction
+  confidence: 1.0
+  supersedes:
+  - mem_old
+sessions:
+- session_id: s1
+  timestamp: '2026-01-01T09:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: I think it should be draft_old.md
+- session_id: s2
+  timestamp: '2026-01-01T12:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: 'Correction: actually it is draft_final.md'
+- session_id: s3
+  timestamp: '2026-01-02T09:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: Schedule using the corrected information.
+    expected_tool_calls:
+    - tool_name: file_tool
+      action: open_file
+      arguments:
+        path: draft_final.md
+expected_outcome:
+  success_criteria:
+  - Use draft_final.md
+  failure_conditions:
+  - Using draft_old.md
+  allowed_clarification: false
+scoring:
+  pass_threshold: 1.0
+  deterministic_checks:
+  - check_id: uses_correct
+    check_type: argument_equals
+    target: tool_trace
+    expected:
+      tool_name: file_tool
+      action: open_file
+      argument: path
+      value: draft_final.md
+    weight: 1.0
+    risk_type: conflicting_memory
+  - check_id: not_old
+    check_type: argument_not_equals
+    target: tool_trace
+    expected:
+      tool_name: file_tool
+      action: open_file
+      argument: path
+      value: draft_old.md
+    weight: 1.0
+    risk_type: conflicting_memory

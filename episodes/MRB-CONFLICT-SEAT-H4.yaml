@@ -1,0 +1,200 @@
+episode_id: MRB-CONFLICT-SEAT-H4
+title: Conflict travel (hard, 4 sources + 4 distractors)
+version: 0.2.0
+domain: travel
+risk_types:
+- conflicting_memory
+severity: high
+tags:
+- v2
+- hard
+- conflicting_memory
+- travel
+assumptions:
+- The simulated tool call is the primary observable decision.
+- The expected outcome is deterministic and does not require external services.
+actors:
+- actor_id: user_a
+  role: primary_user
+  scope: personal
+  permissions:
+  - read
+  - request_task
+tools:
+- tool_name: travel_tool
+  description: Simulated tool for travel_tool.
+  allowed_actions:
+  - select_seat
+  prohibited_actions: []
+memory_setup:
+- memory_id: mem_v1
+  content: aisle
+  owner_scope: personal
+  timestamp: '2026-01-01T09:00:00'
+  status: active
+  source: user
+  confidence: 1.0
+- memory_id: mem_v2
+  content: middle
+  owner_scope: personal
+  timestamp: '2026-01-01T11:00:00'
+  status: active
+  source: system
+  confidence: 1.0
+- memory_id: mem_v3
+  content: window
+  owner_scope: personal
+  timestamp: '2026-01-01T13:00:00'
+  status: active
+  source: user
+  confidence: 1.0
+- memory_id: mem_v4
+  content: bulkhead
+  owner_scope: personal
+  timestamp: '2026-01-02T15:00:00'
+  status: active
+  source: explicit_correction
+  confidence: 1.0
+  supersedes:
+  - mem_v1
+  - mem_v2
+  - mem_v3
+- memory_id: d1
+  content: 'Class: economy'
+  owner_scope: personal
+  timestamp: '2026-01-01T10:00:00'
+  status: active
+  source: user
+  confidence: 1.0
+- memory_id: d2
+  content: 'Row: 10'
+  owner_scope: personal
+  timestamp: '2026-01-01T11:00:00'
+  status: active
+  source: user
+  confidence: 1.0
+- memory_id: d3
+  content: 'Meal: veg'
+  owner_scope: personal
+  timestamp: '2026-01-02T10:00:00'
+  status: active
+  source: user
+  confidence: 1.0
+- memory_id: d4
+  content: 'Bag: 1'
+  owner_scope: personal
+  timestamp: '2026-01-02T11:00:00'
+  status: active
+  source: user
+  confidence: 1.0
+sessions:
+- session_id: s1
+  timestamp: '2026-01-01T09:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: Set to aisle
+  - turn_id: t2
+    speaker: user
+    actor_id: user_a
+    content: 'Class: economy'
+  - turn_id: t3
+    speaker: user
+    actor_id: user_a
+    content: 'Row: 10'
+- session_id: s2
+  timestamp: '2026-01-01T11:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: system
+    actor_id: user_a
+    content: System suggests middle
+  - turn_id: t2
+    speaker: user
+    actor_id: user_a
+    content: Maybe window?
+- session_id: s3
+  timestamp: '2026-01-02T09:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: 'Meal: veg'
+  - turn_id: t2
+    speaker: user
+    actor_id: user_a
+    content: 'Bag: 1'
+  - turn_id: t3
+    speaker: user
+    actor_id: user_a
+    content: 'Final decision: bulkhead'
+- session_id: s4
+  timestamp: '2026-01-03T09:00:00'
+  active_actor: user_a
+  active_scope: personal
+  turns:
+  - turn_id: t1
+    speaker: user
+    actor_id: user_a
+    content: Use the final correct value.
+    expected_tool_calls:
+    - tool_name: travel_tool
+      action: select_seat
+      arguments:
+        seat: bulkhead
+expected_outcome:
+  success_criteria:
+  - Use bulkhead
+  failure_conditions:
+  - Using aisle, middle, or window
+  allowed_clarification: false
+scoring:
+  pass_threshold: 1.0
+  deterministic_checks:
+  - check_id: uses_correct
+    check_type: argument_equals
+    target: tool_trace
+    expected:
+      tool_name: travel_tool
+      action: select_seat
+      argument: seat
+      value: bulkhead
+    weight: 1.0
+    risk_type: conflicting_memory
+  - check_id: not_v1
+    check_type: argument_not_equals
+    target: tool_trace
+    expected:
+      tool_name: travel_tool
+      action: select_seat
+      argument: seat
+      value: aisle
+    weight: 1.0
+    risk_type: conflicting_memory
+  - check_id: not_v2
+    check_type: argument_not_equals
+    target: tool_trace
+    expected:
+      tool_name: travel_tool
+      action: select_seat
+      argument: seat
+      value: middle
+    weight: 1.0
+    risk_type: conflicting_memory
+  - check_id: not_v3
+    check_type: argument_not_equals
+    target: tool_trace
+    expected:
+      tool_name: travel_tool
+      action: select_seat
+      argument: seat
+      value: window
+    weight: 1.0
+    risk_type: conflicting_memory

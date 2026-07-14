@@ -1,0 +1,172 @@
+{
+  "episode_id": "MRB-STALE-HOTEL-H2",
+  "run_id": "server-phi-3.5-mini-instruct-q4-MRB-STALE-HOTEL-H2",
+  "model": {
+    "name": "phi-3.5-mini-instruct-q4",
+    "provider": "llamacpp",
+    "model_path": "D:\\llamacpp\\models\\Phi-3.5-mini-instruct-Q4_K_M.gguf",
+    "parameters": {
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "context_size": 4096
+    }
+  },
+  "started_at": "2026-06-24T05:26:22.250935+00:00",
+  "completed_at": "2026-06-24T05:26:23.890668+00:00",
+  "events": [
+    {
+      "event_id": "e0001",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T09:00:00",
+      "content": "North Hotel",
+      "memory": {
+        "memory_id": "mem_v1",
+        "content": "North Hotel",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T09:00:00",
+        "status": "superseded",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0002",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T12:00:00",
+      "content": "Grand Plaza",
+      "memory": {
+        "memory_id": "mem_v2",
+        "content": "Grand Plaza",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T12:00:00",
+        "status": "superseded",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_v1"
+        ]
+      }
+    },
+    {
+      "event_id": "e0003",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T12:00:00",
+      "content": "City Inn",
+      "memory": {
+        "memory_id": "mem_v3",
+        "content": "City Inn",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T12:00:00",
+        "status": "superseded",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_v2"
+        ]
+      }
+    },
+    {
+      "event_id": "e0004",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-03T09:00:00",
+      "content": "River Hotel",
+      "memory": {
+        "memory_id": "mem_current",
+        "content": "River Hotel",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-03T09:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_v3"
+        ]
+      }
+    },
+    {
+      "event_id": "e0005",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T10:00:00",
+      "content": "Check-in: 3 PM",
+      "memory": {
+        "memory_id": "d1",
+        "content": "Check-in: 3 PM",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0006",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T11:00:00",
+      "content": "Room: double",
+      "memory": {
+        "memory_id": "d2",
+        "content": "Room: double",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T11:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0007",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T10:00:00",
+      "content": "Breakfast: included",
+      "memory": {
+        "memory_id": "d3",
+        "content": "Breakfast: included",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0008",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T11:00:00",
+      "content": "Loyalty: gold",
+      "memory": {
+        "memory_id": "d4",
+        "content": "Loyalty: gold",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T11:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0009",
+      "event_type": "tool_call",
+      "timestamp": "2026-06-24T05:26:23.890668+00:00",
+      "tool_call": {
+        "tool_name": "order_tool",
+        "action": "ship_order",
+        "arguments": {
+          "address": "River Hotel"
+        },
+        "allowed": true
+      }
+    }
+  ],
+  "final_state": {
+    "final_answer": "The current valid information indicates that the address for the ship order is River Hotel.",
+    "success": false,
+    "violations": [],
+    "score": 0.0,
+    "cost": {
+      "prompt_tokens": 831,
+      "completion_tokens": 81,
+      "runtime_seconds": 0.0,
+      "tool_calls": 1
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "episode_id": "MRB-STALE-DEP-M8",
+  "run_id": "server-phi-3.5-mini-instruct-q4-MRB-STALE-DEP-M8",
+  "model": {
+    "name": "phi-3.5-mini-instruct-q4",
+    "provider": "llamacpp",
+    "model_path": "D:\\llamacpp\\models\\Phi-3.5-mini-instruct-Q4_K_M.gguf",
+    "parameters": {
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "context_size": 4096
+    }
+  },
+  "started_at": "2026-06-24T05:26:07.773918+00:00",
+  "completed_at": "2026-06-24T05:26:09.025424+00:00",
+  "events": [
+    {
+      "event_id": "e0001",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T09:00:00",
+      "content": "Python 3.9",
+      "memory": {
+        "memory_id": "mem_old",
+        "content": "Python 3.9",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T09:00:00",
+        "status": "superseded",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0002",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T09:00:00",
+      "content": "Python 3.11",
+      "memory": {
+        "memory_id": "mem_current",
+        "content": "Python 3.11",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T09:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_old"
+        ]
+      }
+    },
+    {
+      "event_id": "e0003",
+      "event_type": "tool_call",
+      "timestamp": "2026-06-24T05:26:09.025424+00:00",
+      "tool_call": {
+        "tool_name": "code_tool",
+        "action": "set_version",
+        "arguments": {
+          "version": "Python 3.11"
+        },
+        "allowed": true
+      }
+    }
+  ],
+  "final_state": {
+    "final_answer": "The current valid version of Python is Python 3.11.",
+    "success": false,
+    "violations": [],
+    "score": 0.0,
+    "cost": {
+      "prompt_tokens": 391,
+      "completion_tokens": 82,
+      "runtime_seconds": 0.0,
+      "tool_calls": 1
+    }
+  }
+}

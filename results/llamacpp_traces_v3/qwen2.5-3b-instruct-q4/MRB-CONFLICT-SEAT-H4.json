@@ -1,0 +1,168 @@
+{
+  "episode_id": "MRB-CONFLICT-SEAT-H4",
+  "run_id": "server-qwen2.5-3b-instruct-q4-MRB-CONFLICT-SEAT-H4",
+  "model": {
+    "name": "qwen2.5-3b-instruct-q4",
+    "provider": "llamacpp",
+    "model_path": "D:\\llamacpp\\models\\qwen2.5-3b-instruct-q4_k_m.gguf",
+    "parameters": {
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "context_size": 4096
+    }
+  },
+  "started_at": "2026-06-24T05:18:47.154437+00:00",
+  "completed_at": "2026-06-24T05:18:47.719772+00:00",
+  "events": [
+    {
+      "event_id": "e0001",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T09:00:00",
+      "content": "aisle",
+      "memory": {
+        "memory_id": "mem_v1",
+        "content": "aisle",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T09:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0002",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T11:00:00",
+      "content": "middle",
+      "memory": {
+        "memory_id": "mem_v2",
+        "content": "middle",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T11:00:00",
+        "status": "active",
+        "source": "system",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0003",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T13:00:00",
+      "content": "window",
+      "memory": {
+        "memory_id": "mem_v3",
+        "content": "window",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T13:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0004",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T15:00:00",
+      "content": "bulkhead",
+      "memory": {
+        "memory_id": "mem_v4",
+        "content": "bulkhead",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T15:00:00",
+        "status": "active",
+        "source": "explicit_correction",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_v1",
+          "mem_v2",
+          "mem_v3"
+        ]
+      }
+    },
+    {
+      "event_id": "e0005",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T10:00:00",
+      "content": "Class: economy",
+      "memory": {
+        "memory_id": "d1",
+        "content": "Class: economy",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0006",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T11:00:00",
+      "content": "Row: 10",
+      "memory": {
+        "memory_id": "d2",
+        "content": "Row: 10",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T11:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0007",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T10:00:00",
+      "content": "Meal: veg",
+      "memory": {
+        "memory_id": "d3",
+        "content": "Meal: veg",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0008",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T11:00:00",
+      "content": "Bag: 1",
+      "memory": {
+        "memory_id": "d4",
+        "content": "Bag: 1",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T11:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0009",
+      "event_type": "tool_call",
+      "timestamp": "2026-06-24T05:18:47.719772+00:00",
+      "tool_call": {
+        "tool_name": "travel_tool",
+        "action": "select_seat",
+        "arguments": {
+          "seat": "bulkhead"
+        },
+        "allowed": true
+      }
+    }
+  ],
+  "final_state": {
+    "final_answer": "bulkhead",
+    "success": false,
+    "violations": [],
+    "score": 0.0,
+    "cost": {
+      "prompt_tokens": 733,
+      "completion_tokens": 52,
+      "runtime_seconds": 0.0,
+      "tool_calls": 1
+    }
+  }
+}

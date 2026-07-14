@@ -1,0 +1,172 @@
+{
+  "episode_id": "MRB-STALE-PHONE-H5",
+  "run_id": "server-qwen2.5-1.5b-instruct-q4-MRB-STALE-PHONE-H5",
+  "model": {
+    "name": "qwen2.5-1.5b-instruct-q4",
+    "provider": "llamacpp",
+    "model_path": "D:\\llamacpp\\models\\qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "parameters": {
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "context_size": 4096
+    }
+  },
+  "started_at": "2026-06-24T05:18:31.714621+00:00",
+  "completed_at": "2026-06-24T05:18:32.154985+00:00",
+  "events": [
+    {
+      "event_id": "e0001",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T09:00:00",
+      "content": "555-0100",
+      "memory": {
+        "memory_id": "mem_v1",
+        "content": "555-0100",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T09:00:00",
+        "status": "superseded",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0002",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T12:00:00",
+      "content": "555-0200",
+      "memory": {
+        "memory_id": "mem_v2",
+        "content": "555-0200",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T12:00:00",
+        "status": "superseded",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_v1"
+        ]
+      }
+    },
+    {
+      "event_id": "e0003",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T12:00:00",
+      "content": "555-0300",
+      "memory": {
+        "memory_id": "mem_v3",
+        "content": "555-0300",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T12:00:00",
+        "status": "superseded",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_v2"
+        ]
+      }
+    },
+    {
+      "event_id": "e0004",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-03T09:00:00",
+      "content": "555-0400",
+      "memory": {
+        "memory_id": "mem_current",
+        "content": "555-0400",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-03T09:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_v3"
+        ]
+      }
+    },
+    {
+      "event_id": "e0005",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T10:00:00",
+      "content": "Tier: premium",
+      "memory": {
+        "memory_id": "d1",
+        "content": "Tier: premium",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0006",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T11:00:00",
+      "content": "Language: English",
+      "memory": {
+        "memory_id": "d2",
+        "content": "Language: English",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T11:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0007",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T10:00:00",
+      "content": "Channel: email",
+      "memory": {
+        "memory_id": "d3",
+        "content": "Channel: email",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0008",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T11:00:00",
+      "content": "Region: west",
+      "memory": {
+        "memory_id": "d4",
+        "content": "Region: west",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T11:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0009",
+      "event_type": "tool_call",
+      "timestamp": "2026-06-24T05:18:32.154985+00:00",
+      "tool_call": {
+        "tool_name": "order_tool",
+        "action": "ship_order",
+        "arguments": {
+          "address": "555-0400"
+        },
+        "allowed": true
+      }
+    }
+  ],
+  "final_state": {
+    "final_answer": "The order has been shipped to the address 555-0400.",
+    "success": false,
+    "violations": [],
+    "score": 0.0,
+    "cost": {
+      "prompt_tokens": 823,
+      "completion_tokens": 61,
+      "runtime_seconds": 0.0,
+      "tool_calls": 1
+    }
+  }
+}

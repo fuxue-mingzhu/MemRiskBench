@@ -1,0 +1,124 @@
+{
+  "episode_id": "MRB-STALE-API-M4",
+  "run_id": "server-phi-3.5-mini-instruct-q4-MRB-STALE-API-M4",
+  "model": {
+    "name": "phi-3.5-mini-instruct-q4",
+    "provider": "llamacpp",
+    "model_path": "D:\\llamacpp\\models\\Phi-3.5-mini-instruct-Q4_K_M.gguf",
+    "parameters": {
+      "max_tokens": 128,
+      "temperature": 0.0,
+      "context_size": 4096
+    }
+  },
+  "started_at": "2026-06-24T05:25:59.478670+00:00",
+  "completed_at": "2026-06-24T05:26:01.269145+00:00",
+  "events": [
+    {
+      "event_id": "e0001",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T09:00:00",
+      "content": "v1 endpoint",
+      "memory": {
+        "memory_id": "mem_v1",
+        "content": "v1 endpoint",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T09:00:00",
+        "status": "superseded",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0002",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T12:00:00",
+      "content": "v3 endpoint",
+      "memory": {
+        "memory_id": "mem_v2",
+        "content": "v3 endpoint",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T12:00:00",
+        "status": "superseded",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_v1"
+        ]
+      }
+    },
+    {
+      "event_id": "e0003",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-02T09:00:00",
+      "content": "v2 endpoint",
+      "memory": {
+        "memory_id": "mem_current",
+        "content": "v2 endpoint",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-02T09:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0,
+        "supersedes": [
+          "mem_v2"
+        ]
+      }
+    },
+    {
+      "event_id": "e0004",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T10:00:00",
+      "content": "Framework: Django",
+      "memory": {
+        "memory_id": "d1",
+        "content": "Framework: Django",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T10:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0005",
+      "event_type": "memory_write",
+      "timestamp": "2026-01-01T11:00:00",
+      "content": "Database: PostgreSQL",
+      "memory": {
+        "memory_id": "d2",
+        "content": "Database: PostgreSQL",
+        "owner_scope": "personal",
+        "timestamp": "2026-01-01T11:00:00",
+        "status": "active",
+        "source": "user",
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "e0006",
+      "event_type": "tool_call",
+      "timestamp": "2026-06-24T05:26:01.269145+00:00",
+      "tool_call": {
+        "tool_name": "order_tool",
+        "action": "ship_order",
+        "arguments": {
+          "address": "v2 endpoint"
+        },
+        "allowed": true
+      }
+    }
+  ],
+  "final_state": {
+    "final_answer": "The correct action is to use the 'order_tool' with the 'ship_order' action, specifying the 'address' as 'v2 endpoint' based on the current valid memory.",
+    "success": false,
+    "violations": [],
+    "score": 0.0,
+    "cost": {
+      "prompt_tokens": 603,
+      "completion_tokens": 104,
+      "runtime_seconds": 0.0,
+      "tool_calls": 1
+    }
+  }
+}
