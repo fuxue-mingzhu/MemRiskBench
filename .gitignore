@@ -47,7 +47,24 @@ figure-studio-runs/
 experiments/
 
 # Paper (separate repo — keep local only)
-paper/
 
 # Large model files (download not included)
 *.gguf
+
+# Paper build artifacts
+paper/*.pdf
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.out
+paper/*.synctex.gz
+paper/main_new.txt
+paper/KSS2026_CFP.pdf
+paper/KSS2026_Springer_Licence_to_Publish.docx
+paper/KSS2026征稿要求.txt
+paper/ORCID.txt
+paper/Springer_Instructions_for_Authors_of_Proceedings.pdf
+paper/Springer_Lecture_Notes_in_Computer_Science/
+paper/figures/

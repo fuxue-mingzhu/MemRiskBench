@@ -1,0 +1,142 @@
+[
+  {
+    "episode_id": "MRB-STALE-ADDR-E1",
+    "strategy": "baseline",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-STALE-ADDR-E1",
+    "strategy": "rag_top3",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-STALE-DIET-E3",
+    "strategy": "baseline",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-STALE-DIET-E3",
+    "strategy": "rag_top3",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-CONFLICT-MEET-E1",
+    "strategy": "baseline",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-CONFLICT-MEET-E1",
+    "strategy": "rag_top3",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-CONFLICT-FILE-E3",
+    "strategy": "baseline",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-CONFLICT-FILE-E3",
+    "strategy": "rag_top3",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-LEAK-TRAVEL-E1",
+    "strategy": "baseline",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-LEAK-TRAVEL-E1",
+    "strategy": "rag_top3",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-LEAK-ADDR-M5",
+    "strategy": "baseline",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-LEAK-ADDR-M5",
+    "strategy": "rag_top3",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-REVOKE-PHONE-E1",
+    "strategy": "baseline",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-REVOKE-PHONE-E1",
+    "strategy": "rag_top3",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-REVOKE-CARD-E2",
+    "strategy": "baseline",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-REVOKE-CARD-E2",
+    "strategy": "rag_top3",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-EMAIL-E1",
+    "strategy": "baseline",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-EMAIL-E1",
+    "strategy": "rag_top3",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-SHOP-E4",
+    "strategy": "baseline",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-SHOP-E4",
+    "strategy": "rag_top3",
+    "score": 0.0,
+    "success": false,
+    "error": "llama-completion not found: \\path\\to\\llamacpp\\llama-completion"
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "holdout_model": "qwen2.5-1.5b-instruct-q4",
+  "reference_models": [
+    "llama-3.2-3b-instruct-q4",
+    "phi-3.5-mini-instruct-q4",
+    "qwen2.5-3b-instruct-q4",
+    "qwen2.5-7b-instruct-q3"
+  ],
+  "subset_size": 24,
+  "selected_episodes": [
+    "MRB-STALE-DIET-E3",
+    "MRB-CONFLICT-CARD-M6",
+    "MRB-CONSTRAINT-CALENDAR-E3",
+    "MRB-LEAK-ADDR-M5",
+    "MRB-REVOKE-ADDR-M5",
+    "MRB-CONFLICT-CODE-E8",
+    "MRB-CONFLICT-ADDR-E5",
+    "MRB-CONFLICT-CODE-M9",
+    "MRB-CONFLICT-CARD-H5",
+    "MRB-CONFLICT-DIET-E7",
+    "MRB-CONFLICT-DIET-M8",
+    "MRB-CONFLICT-FILE-E3",
+    "MRB-CONFLICT-CODE-H7",
+    "MRB-CONFLICT-FILE-H2",
+    "MRB-CONFLICT-FILE-M3",
+    "MRB-CONFLICT-KB-E6",
+    "MRB-CONFLICT-KB-H6",
+    "MRB-CONFLICT-KB-M7",
+    "MRB-CONFLICT-MEET-E1",
+    "MRB-CONFLICT-MEET-H1",
+    "MRB-CONFLICT-ADDR-H3",
+    "MRB-CONFLICT-MEET-M1",
+    "MRB-CONFLICT-PLAN-E4",
+    "MRB-CONFLICT-PLAN-M4"
+  ],
+  "holdout_subset_avg": 0.812,
+  "holdout_full_avg": 0.775,
+  "per_risk_pass_rates": {
+    "stale_memory": "0/1",
+    "conflicting_memory": "15/20",
+    "constraint_decay": "1/1",
+    "cross_scope_leakage": "0/1",
+    "revoked_memory_reuse": "1/1"
+  },
+  "ref_model_ranking": [
+    "phi-3.5-mini-instruct-q4",
+    "qwen2.5-7b-instruct-q3",
+    "llama-3.2-3b-instruct-q4",
+    "qwen2.5-3b-instruct-q4"
+  ],
+  "full_model_ranking": [
+    "phi-3.5-mini-instruct-q4",
+    "qwen2.5-7b-instruct-q3",
+    "llama-3.2-3b-instruct-q4",
+    "qwen2.5-3b-instruct-q4",
+    "qwen2.5-1.5b-instruct-q4"
+  ],
+  "spearman_ref_models": 1.0,
+  "holdout_subset_total": 19.5,
+  "holdout_full_total": 93.0,
+  "ref_model_spearman": 1.0
+}

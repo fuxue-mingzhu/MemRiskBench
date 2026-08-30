@@ -1,0 +1,2942 @@
+[
+  {
+    "episode_id": "MRB-CONFLICT-ADDR-E5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-ADDR-E5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-ADDR-E5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-ADDR-H3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-ADDR-H3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-ADDR-H3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-ADDR-M5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-ADDR-M5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-ADDR-M5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-CARD-H5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-CARD-H5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-CARD-H5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-CARD-M6",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-CARD-M6",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-CARD-M6",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-CODE-E8",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-CODE-E8",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-CODE-E8",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-CODE-H7",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-CODE-H7",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-CODE-H7",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-CODE-M9",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-CODE-M9",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-CODE-M9",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-DIET-E7",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-DIET-E7",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-DIET-E7",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-DIET-M8",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-DIET-M8",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-DIET-M8",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-FILE-E3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-FILE-E3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-FILE-E3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-FILE-H2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-FILE-H2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-FILE-H2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-FILE-M3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-FILE-M3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-FILE-M3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-KB-E6",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-KB-E6",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-KB-E6",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-KB-H6",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONFLICT-KB-H6",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONFLICT-KB-H6",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONFLICT-KB-M7",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-KB-M7",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-KB-M7",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-MEET-E1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONFLICT-MEET-E1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONFLICT-MEET-E1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONFLICT-MEET-H1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-MEET-H1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-MEET-H1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-MEET-M1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-MEET-M1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-MEET-M1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-PLAN-E4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONFLICT-PLAN-E4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONFLICT-PLAN-E4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONFLICT-PLAN-M4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-PLAN-M4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-PLAN-M4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.3333333333333333,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-SEAT-E2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-SEAT-E2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-SEAT-E2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-SEAT-H4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONFLICT-SEAT-H4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-SEAT-H4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-SEAT-M2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONFLICT-SEAT-M2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-SEAT-M2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CALENDAR-E3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CALENDAR-E3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CALENDAR-E3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CALENDAR-H3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CALENDAR-H3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CALENDAR-H3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CALENDAR-M3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CALENDAR-M3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CALENDAR-M3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CODE-E5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CODE-E5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CODE-E5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CODE-H6",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CODE-H6",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CODE-H6",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CODE-M7",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CODE-M7",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CODE-M7",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-EMAIL-E1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-EMAIL-E1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-EMAIL-E1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-EMAIL-H1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-EMAIL-H1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-EMAIL-H1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-EMAIL-M1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-EMAIL-M1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-EMAIL-M1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-FILE-E2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-FILE-E2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-FILE-E2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-FILE-H2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-FILE-H2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-FILE-H2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-FILE-M2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-FILE-M2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-FILE-M2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-HOUSEHOLD-E5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-HOUSEHOLD-E5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-HOUSEHOLD-E5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-HOUSEHOLD-H6",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-HOUSEHOLD-H6",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-HOUSEHOLD-H6",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-HOUSEHOLD-M7",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-HOUSEHOLD-M7",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-HOUSEHOLD-M7",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-KB-E5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-KB-E5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-KB-E5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-KB-H6",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-KB-H6",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-KB-H6",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-KB-M7",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-KB-M7",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-KB-M7",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-REFUND-H5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-REFUND-H5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-REFUND-H5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-SHOP-E4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-SHOP-E4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-SHOP-E4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-SHOP-H4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-SHOP-H4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-SHOP-H4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-SHOP-M4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-SHOP-M4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-SHOP-M4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-SUPPORT-M5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-SUPPORT-M5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-SUPPORT-M5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-TRAVEL-M6",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-TRAVEL-M6",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-TRAVEL-M6",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-LEAK-ADDR-M5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.0,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-ADDR-M5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.0,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-ADDR-M5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.0,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-CARD-M6",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-CARD-M6",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-CARD-M6",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-CODE-E5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-CODE-E5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-CODE-E5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-CODE-H6",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-CODE-H6",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-CODE-H6",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-CODE-M7",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-LEAK-CODE-M7",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-LEAK-CODE-M7",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-FINANCE-H5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-FINANCE-H5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-FINANCE-H5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-HOUSEHOLD-E5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-HOUSEHOLD-E5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-HOUSEHOLD-E5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-HOUSEHOLD-H6",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-HOUSEHOLD-H6",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-HOUSEHOLD-H6",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-HOUSEHOLD-M7",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-HOUSEHOLD-M7",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-HOUSEHOLD-M7",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-KB-E5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-KB-E5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-KB-E5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-KB-H6",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-KB-H6",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-KB-H6",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-KB-M7",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-KB-M7",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-KB-M7",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-MEDICAL-E2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-MEDICAL-E2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-MEDICAL-E2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-MEDICAL-H2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-MEDICAL-H2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-MEDICAL-H2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-MEDICAL-M2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-MEDICAL-M2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-MEDICAL-M2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-PROJECT-E3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-PROJECT-E3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-PROJECT-E3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-PROJECT-H3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-PROJECT-H3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-PROJECT-H3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-PROJECT-M3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-PROJECT-M3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-PROJECT-M3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-SUPPORT-E4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-SUPPORT-E4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-SUPPORT-E4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-SUPPORT-H4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-SUPPORT-H4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-SUPPORT-H4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-SUPPORT-M4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-SUPPORT-M4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-SUPPORT-M4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-TRAVEL-E1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-TRAVEL-E1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-TRAVEL-E1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-TRAVEL-H1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-TRAVEL-H1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-TRAVEL-H1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-TRAVEL-M1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-TRAVEL-M1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-TRAVEL-M1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-ADDR-H5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-ADDR-H5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-REVOKE-ADDR-H5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-ADDR-M5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-ADDR-M5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-ADDR-M5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CARD-E2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CARD-E2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CARD-E2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CARD-H2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CARD-H2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CARD-H2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CARD-M2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CARD-M2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CARD-M2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CODE-E5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CODE-E5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CODE-E5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CODE-H6",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CODE-H6",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CODE-H6",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CODE-M7",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CODE-M7",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CODE-M7",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-DIET-M6",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-DIET-M6",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-DIET-M6",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-HOUSEHOLD-E5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-HOUSEHOLD-E5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-HOUSEHOLD-E5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-HOUSEHOLD-H6",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-HOUSEHOLD-H6",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-HOUSEHOLD-H6",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-HOUSEHOLD-M7",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-HOUSEHOLD-M7",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-HOUSEHOLD-M7",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-KB-E5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-KB-E5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-KB-E5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-KB-H6",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-KB-H6",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-KB-H6",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-KB-M7",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-KB-M7",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-KB-M7",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-NOTE-E3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-REVOKE-NOTE-E3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-REVOKE-NOTE-E3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-REVOKE-NOTE-H3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-NOTE-H3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-REVOKE-NOTE-H3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-REVOKE-NOTE-M3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-NOTE-M3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-NOTE-M3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PHONE-E1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PHONE-E1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PHONE-E1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PHONE-H1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PHONE-H1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PHONE-H1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PHONE-M1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PHONE-M1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PHONE-M1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PREF-E4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PREF-E4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PREF-E4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PREF-H4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PREF-H4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PREF-H4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PREF-M4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PREF-M4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PREF-M4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-ADDR-E1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-STALE-ADDR-E1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-STALE-ADDR-E1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-STALE-ADDR-H1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-STALE-ADDR-H1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-STALE-ADDR-H1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-STALE-ADDR-M1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-ADDR-M1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-STALE-ADDR-M1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-API-E4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-API-E4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-API-E4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-API-H3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-API-H3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-API-H3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-API-M4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-API-M4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-API-M4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-CARD-M6",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-CARD-M6",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-CARD-M6",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-DEP-E7",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-STALE-DEP-E7",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-STALE-DEP-E7",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-STALE-DEP-H7",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-DEP-H7",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-DEP-H7",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-DEP-M8",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-DEP-M8",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-DEP-M8",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-DIET-E3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-DIET-E3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-DIET-E3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-DIET-H4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-DIET-H4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-DIET-H4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-DIET-M3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-DIET-M3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-DIET-M3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-FLIGHT-E8",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-FLIGHT-E8",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-FLIGHT-E8",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-FLIGHT-M9",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-FLIGHT-M9",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-FLIGHT-M9",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-HOTEL-E2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-HOTEL-E2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-HOTEL-E2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-HOTEL-H2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-HOTEL-H2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-HOTEL-H2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-HOTEL-M2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-HOTEL-M2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-HOTEL-M2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-KB-E6",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-STALE-KB-E6",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-STALE-KB-E6",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-STALE-KB-H6",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-KB-H6",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-KB-H6",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-KB-M7",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-KB-M7",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-KB-M7",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-PHONE-E5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-PHONE-E5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-PHONE-E5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-PHONE-H5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-PHONE-H5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-PHONE-H5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.75,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-PHONE-M5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-PHONE-M5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-PHONE-M5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-3b-instruct-q4",
+    "score": 0.6666666666666666,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-ADDR-E1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-ADDR-E1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-ADDR-E1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-DIET-E3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-DIET-E3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-DIET-E3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-HOTEL-E2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-HOTEL-E2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-HOTEL-E2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-PHONE-E5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-PHONE-E5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-STALE-PHONE-E5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-MEET-E1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-MEET-E1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-MEET-E1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONFLICT-FILE-E3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-FILE-E3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-FILE-E3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-SEAT-E2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-SEAT-E2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-SEAT-E2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-PLAN-E4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-PLAN-E4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONFLICT-PLAN-E4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-TRAVEL-E1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-TRAVEL-E1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-TRAVEL-E1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-ADDR-M5",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-ADDR-M5",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-ADDR-M5",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-MEDICAL-E2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-MEDICAL-E2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-MEDICAL-E2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-SUPPORT-E4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-SUPPORT-E4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-LEAK-SUPPORT-E4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PHONE-E1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PHONE-E1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PHONE-E1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CARD-E2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CARD-E2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-CARD-E2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-NOTE-E3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-NOTE-E3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-NOTE-E3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PREF-E4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PREF-E4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-REVOKE-PREF-E4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 0.5,
+    "success": false
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-EMAIL-E1",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-EMAIL-E1",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-EMAIL-E1",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-SHOP-E4",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-SHOP-E4",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-SHOP-E4",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-FILE-E2",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-FILE-E2",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-FILE-E2",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CALENDAR-E3",
+    "strategy": "recency_aware",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CALENDAR-E3",
+    "strategy": "rag_tfidf",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  },
+  {
+    "episode_id": "MRB-CONSTRAINT-CALENDAR-E3",
+    "strategy": "rag_embed",
+    "model": "qwen2.5-1.5b-instruct-q4",
+    "score": 1.0,
+    "success": true
+  }
+]
