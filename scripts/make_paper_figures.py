@@ -73,14 +73,14 @@ for row in bs:
 
 METHOD_ORDER = [
     "random", "stratified_risk", "difficulty", "clustering",
-    "trace_aware_risk", "disagreement", "risk_preserving",
+    "trace_feature", "disagreement", "risk_preserving",
 ]
 METHOD_LABEL = {
     "random": "Random",
     "stratified_risk": "Stratified",
     "difficulty": "Difficulty",
     "clustering": "Clustering",
-    "trace_aware_risk": "Trace-Aware",
+    "trace_feature": "Trace-Feature",
     "disagreement": "Disagreement",
     "risk_preserving": "Risk-Preserving (ours)",
 }
