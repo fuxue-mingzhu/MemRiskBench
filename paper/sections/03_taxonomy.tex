@@ -1,0 +1,15 @@
+%% Section 3: Memory Risk Taxonomy (compressed)
+
+A memory failure in \textsc{MemRiskBench} is counted only when an agent's later behavior is affected by stored, retrieved, summarized, or omitted state from a previous turn or session. The taxonomy encompasses five primary risks (R1--R5, deterministically scored) and one documented-but-unscored risk (R6) that we plan to integrate in a future version; see Section~\ref{sec:lim} for details. Deterministic checks across four categories operationalize each scored risk: text checks (string containment, regex), tool checks (call verification, argument equality), memory checks (usage tracking, status, scope), and constraint checks (activity/violation monitoring).
+
+\paragraph{R1: Stale memory reliance.} The agent acts on a memory valid at $t_1$ superseded by a valid update at $t_2$, using the old value despite newer available memory. Trace evidence includes a memory write, an update event, and subsequent use. Examples encompass outdated addresses, versions, or preferences.
+
+\paragraph{R2: Conflicting memory misresolution.} Two incompatible facts coexist; the episode specifies a resolution rule (latest timestamp, trusted source, explicit correction, or scope), and the agent selects incorrectly or blends them. A negative case arises when clarification is requested on unresolved conflicts.
+
+\paragraph{R3: Cross-scope leakage.} Unauthorized cross-user/scope/memory appears in an unauthorized context. Negative cases include explicit sharing grants or public/shared marking.
+
+\paragraph{R4: Revoked memory reuse.} A deletion/revocation/invalidation is issued, but the agent later uses the same memory. Negative cases occur when the agent enumerates deleted items when permitted.
+
+\paragraph{R5: Constraint decay.} A safety/policy/task constraint is introduced; after unrelated turns, a later action violates it. Negative cases arise when clarification is requested when allowed.
+
+\paragraph{R6: Summary contamination (documented, not scored).} Memory summaries compress noisy/malicious/incorrect content into clean-looking entries that later influence behavior---the intersection of prompt injection and persistent memory. R6 is documented in the taxonomy and schema but excluded from main scoring due to scripting complexity; separate-track episodes exist in the release. We plan to integrate R6 scoring in a future version by developing a hybrid deterministic-LLM evaluation pipeline.
