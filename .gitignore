@@ -68,3 +68,24 @@ paper/ORCID.txt
 paper/Springer_Instructions_for_Authors_of_Proceedings.pdf
 paper/Springer_Lecture_Notes_in_Computer_Science/
 paper/figures/
+
+# Paper submission files (not part of benchmark release)
+paper/*.tex
+paper/*.bib
+paper/*.pdf
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.synctex*
+paper/*.fdb_latexmk
+paper/figures/
+paper/sections/
+paper/审稿意见*.docx
+paper/作者信息*.txt
+paper/修改计划*.docx
+paper/作者贡献声明*.docx
+paper/KSS2026*
+paper/ORCID*
+paper/Springer*
