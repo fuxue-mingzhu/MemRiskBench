@@ -121,7 +121,7 @@
   },
   {
     "fraction": 0.2,
-    "method": "trace_aware_risk",
+    "method": "trace_feature",
     "spearman_mean": 0.9746794344808961,
     "spearman_std": 2.220446049250313e-16,
     "spearman_ci_lower": 0.9746794344808963,
@@ -289,7 +289,7 @@
   },
   {
     "fraction": 0.3,
-    "method": "trace_aware_risk",
+    "method": "trace_feature",
     "spearman_mean": 0.9746794344808961,
     "spearman_std": 2.220446049250313e-16,
     "spearman_ci_lower": 0.9746794344808963,
@@ -457,7 +457,7 @@
   },
   {
     "fraction": 0.5,
-    "method": "trace_aware_risk",
+    "method": "trace_feature",
     "spearman_mean": 0.9746794344808961,
     "spearman_std": 2.220446049250313e-16,
     "spearman_ci_lower": 0.9746794344808963,
